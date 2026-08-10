@@ -1,0 +1,1163 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="data:application/json;base64,eyJuYW1lIjogIuWBpeW6tzM2NSIsICJzaG9ydF9uYW1lIjogIuWBpeW6tzM2NSIsICJkZXNjcmlwdGlvbiI6ICLooYDlnKfjgIHnnaHnnKDjgIHpgYvli5XjgIHpo5/kuovjgIHmsJfliIbjgpLmr47ml6XoqJjpjLLjgZnjgovjgqLjg5fjg6rjgIIiLCAic3RhcnRfdXJsIjogIi4iLCAic2NvcGUiOiAiLiIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAib3JpZW50YXRpb24iOiAicG9ydHJhaXQiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjRjNGN0Y1IiwgInRoZW1lX2NvbG9yIjogIiMwRTdDNkIiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFNQUFBQURBQ0FZQUFBQlMzR3dIQUFBRkNrbEVRVlI0bk8zZFMxWWJ5UUpGVWNHcU5nelVIb0pwMlVNd0F6VVRvQnBWOHBLeGtQSVRrZkc1ZTdkZWRiQUs3c25JRkM2OWgxTm5ucjU5ZVcvOUdxam43Y2ZyUSt2WGNLbnBpekYyVHFlMlVSeitCeHM5dHh3ZHcyRi9tT0d6eGxFaFZQOURESjg5YW9kUTdZc2JQaVhWQ3FINEZ6VjhhaW9kd21QSkwyYjgxRlo2WTBWcU1ueGFLSEVhN0Q0QmpKOVdTbXh2VndER1QydDdON2c1QU9PbkYzdTJ1Q2tBNDZjM1d6ZTVPZ0RqcDFkYnRya3FBT09uZDJzM3VqZ0E0MmNVYTdhNktBRGpaelJMTjNzM0FPTm5WRXUyVy9TdlFzQm9iZ2JnNnMvbzdtMzQwd0NNbjFuYzJySmJJS0pkRGNEVm45bDh0bWtuQU5IK0NzRFZuMWxkMjdZVGdHaC9CT0Rxeit3K2J0d0pRTFRmQWJqNmsrSnk2MDRBb2dtQWFJK25rOXNmOHB3Mzd3UWdtZ0NJSmdDaUNZQm9EeDZBU2VZRUlKb0FpQ1lBb2dtQWFBSWdtZ0NJOWsvckY1RGkxL2Vmdi8vMzg4dlhocStFUzA2QUExeU8vOW8vMDQ0QUt2dHM3Q0xvZ3dBcXVqZHlFYlFuQUtJSmdHZ0NJSm9BR3ZNYzBKWUFLakhzTVFpQWFBSWdtZ0NJSmdDaUNhQURIcGpiRVFEUkJFQTBBVlRnbG1ZY0FpQ2FBSWdtZ0U2NGJXcERBRVFUQU5FRVFEUWZpL0tCankvSjRnUzQ0T05MOGdqZ2RIdm92NzcvWEJYQ25tZ0VkendCL084OFByYzlXZUlEY051VExUNkFwWVF4cCtnQWpKcm9BQ0EyZ0Y2di9yMitybG5GQnRDS2Q1bjZFaG5BMXF2czNrOTdOdjcrUkFZQVp3SWdXbHdBSGpLNUZCZkFDRVI2bktnQVNneXJ4TmZ3TU55UHFBRGdvNWdBbGw2NVhaMnp4QVN3aFBIbmlRamdpSWRLdndRYlUwUUFTL1EyVU84RUhVTUFHM2duYUI3VEI3QmtyTWFZYS9vQXRoQkVqcWtEY0IvTlBWTUhzSVNyZmJhdUFqaC9Cazh2ZjJXaDVkYy82czg0U3NtZmJVbGRmRFRpdFcvS0VkK29VbGYvcmI4RGVINzVHdmxCV2oxOUJsTlhKMEJQZXZqaGZLYkhLK21vbWdmUTZnZlo4OEJ2bVduNFBmeTdOQStBNVhvWXpHd2lBempxM3I4azQ2K2plUUNqM29vY1plYjcvUjUrOXMwRE9OTHp5OWRWMy9RamZrQTlqQ0JaRjIrRG5rZFE4MHBuYVAzbzZXZlJSUUJuUFgxalJ1TDd0bDNVTFZBTnJmOURHT1BmUndBRE0vNzlCSEJIcnlQcjlYV05SZ0FkV0R0bTR5OUhBSU14L3JJRU1CRGpMMDhBZ3pEK09nU3dRT3ZmQ0J0L1BRS29xTVREcmZIWDFkVnZnakg0b3prQmlDWUFvZ2xnSWJjbWN4SUEwUVJBTkFFUVRRQkVFMEFsSHBySElJQVZqSG8rQWlDYUFJZ21BS0lKZ0dnQ1dNbUQ4RndFUURRQlZPQ1VHSWNBS3BqMTA1eG5KQUNpQ1lCb0FxakFNOEE0QkxDQmdjOURBQnZkK3YvK1pSd0MyT0hqMkkxL1BBOVAzNzY4dDM0UjBJb1RnR2dDSUpvQWlDWUFvZ21BYUFJZ21nQ0lKZ0NpQ1lCb0FpQ2FBSWdtQUtJSmdHZ0NJSm9BaUNZQW9nbUFhQUlnbWdDSUpnQ2lQYjc5ZUgxby9TS2doYmNmcnc5T0FLSUpnR2dDSUpvQWlQWjRPdjMzTU5ENmhjQ1J6cHQzQWhCTkFFVDdIWURiSUZKY2J0MEpRTFEvQW5BS01MdVBHM2NDRU8ydkFKd0N6T3JhdHAwQVJMc2FnRk9BMlh5MmFTY0EwVDROd0NuQUxHNXQrZVlKSUFKR2QyL0Rib0dJZGpjQXB3Q2pXckxkUlNlQUNCak4wczB1dmdVU0FhTllzOVZWendBaW9IZHJON3I2SVZnRTlHckxOamU5Q3lRQ2VyTjFrNXZmQmhVQnZkaXp4VjIvQnhBQnJlM2Q0TzVmaEltQVZrcHNyK2g0bjc1OWVTLzU5ZUNha2hmZG9uOFZ3bWxBYmFVM1ZtMndUZ05LcW5WeHJYN0ZGZ0o3MUw2ck9PeVdSUWlzY2RUdDlPSDM3RUxnbHFPZkk1cyt0SXFCMDZudG15ZmR2V3NqaXJuMTlrN2h2dzZNazlPWGpyWjhBQUFBQUVsRlRrU3VRbUNDIiwgInNpemVzIjogIjE5MngxOTIiLCAidHlwZSI6ICJpbWFnZS9wbmciLCAicHVycG9zZSI6ICJhbnkifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBUUtFbEVRVlI0bk8zZFM1SVRTUmFHMFFCakRBdUZKY0NJV2dLMVVHb0QxQUFUaUNTVnFZYy9ydnQvenJDdHF5dmtFcnFmZTRUb053Y2x2Zi84OGNmc2F3Qm80YjkvL24weit4cjRtemRsRWdNZTRDZUJNSWRGSDhDd0I3aU5LT2pQQW5kZzRBTzBKUWphczZBTkdQZ0FZd21DeDFuQU94bjZBRFdJZ2Z0WXRCc1krZ0MxaVlIcldhaFhHUG9BYXhJREw3TTRGeGo4QUhzUUFzK3pLR2NNZllDOWlZSGZMTVJoOEFPa0VRTGhBV0R3QTJSTERvSElGMjd3QTNBdU1RU2lYckRCRDhCTGtrSWc0b1VhL0FEY0lpRUUzczYrZ040TWZ3QnVsVEE3dGkyY2hEY1BnUDUyUFEzWTdrVVovQUQwc0ZzSWJIVUx3UEFIb0pmZFpzd1dOYlBibXdKQWJUdWNCaXgvQW1ENEF6RGFEck5uNlFEWTRRMEFZRTJyejZBbGp6QldYM1FBOXJMaUxZSGxUZ0FNZndDcVdYRTJMUlVBS3k0d0FCbFdtMUZMSEZtc3RxZ0FaRnZobGtENUV3RERINERWckRDN1NnZkFDZ3NJQU0rcFBzUEtCa0QxaFFPQTExU2VaU1VEb1BLQ0FjQXRxczYwY2dGUWRhRUE0RjRWWjF1cEFLaTRRQURRUXJVWlZ5WUFxaTBNQUxSV2FkYVZDSUJLQ3dJQVBWV1plZE1Eb01wQ0FNQW9GV2JmMUFDb3NBQUFNTVBzR1RndEFHYS9jQUNZYmVZc25CSUFoajhBL0RSckpnNFBBTU1mQVA0MFl6WU9EUURESHdDZU4zcEdEZ3NBd3g4QVhqWnlWZzRKQU1NZkFLNHphbVpPLzNzQUFJRHh1Z2VBM1Q4QTNHYkU3T3dhQUlZL0FOeW45d3p0RmdDR1B3QThwdWNzOVF3QUFBVHFFZ0IyL3dEUVJxK1oyandBREg4QWFLdkhiRzBhQUlZL0FQVFJlc1o2QmdBQUFqVUxBTHQvQU9pcjVheHRFZ0NHUHdDTTBXcm11Z1VBQUlFZURnQzdmd0FZcThYc2RRSUFBSUVlQ2dDN2Z3Q1k0OUVaZkhjQUdQNEFNTmNqczlndEFBQUlkRmNBMlAwRFFBMzN6bVFuQUFBUTZPWUFzUHNIZ0ZydW1jMU9BQUFnMEUwQllQY1BBRFhkT3FPZEFBQkFvS3NEd080ZkFHcTdaVlk3QVFDQVFGY0ZnTjAvQUt6aDJwbnRCQUFBQWdrQUFBajBhZ0E0L2dlQXRWd3p1NTBBQUVDZ0Z3UEE3aDhBMXZUYURIY0NBQUNCQkFBQUJMb1lBSTcvQVdCdEw4MXlKd0FBRUVnQUFFQ2dad1BBOFQ4QTdPSFNUSGNDQUFDQkJBQUFCUG9yQUJ6L0E4QmVucHZ0VGdBQUlKQUFBSUJBQWdBQUF2MFJBTzcvQThDZW5zNTRKd0FBRUVnQUFFQWdBUUFBZ1g0RmdQdi9BTEMzODFudkJBQUFBZ2tBQUFna0FBQWdrQUFBZ0VCdmo4TURnQUNRNGpUem5RQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVldVB2QUFDQVBFNEFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFna0FBQWcwTHZaRndEYzcvdlhiOC8rNXgrK2ZCcDhKY0JxL0ZYQXNLQkxnLzhwSVFCY0lnQmdJZGNPL3FlRUFQQ1Vad0JnRWZjTy8wZi9XV0JQQWdBVzBHS0Fpd0RnbkFBQWdFQUNBSXBydVhOM0NnQ2NDQUFBQ09SWEFGQll6eDI3WHdaQU5pY0FBQkJJQUFCQUlBRUFvVHdRQ05rRUFBQUVFZ0FBRUVnQVFGR082SUdlQkFBQUJCSUFBQkJJQUVBd3R4a2dsd0FBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUNocjVkTDVmQWtBbUFRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQURnbHdBUVNBQUFRQ0FCQUFDQkJBQVU0emdlR0VFQUFFQWdBUUFBZ1FRQWNCeUhXdytRUmdBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUVBaEhzUURSaEVBd0M4Q0JISUlBQUFJSkFBQUlKQUFBSUJBQWdBQUFna0FBQWdrQUlBLytDVUFaQkFBQUJCSUFFQVJkdDdBU0FJQUFBSUpBQUFJSkFBQUlKQUFBUDdpZVFUWW53QUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFJQUNQSFFIakNZQWdHZUpFdGliQUFDQVFBSUFBQUlKQUFBSTlHNzJCVUF2bCs1aGYvanlhZkNWQU5UejV2M25qejltWHdTMGRPM0RhNVZDb1BJRGQ1WFdDV2pIQ1FEYnVIV0ludjc3Qmh5UXlETUFiT0dSSFhUbDNUZEFMd0tBNWJVWTRETWpRSUFBTXdnQUFBZ2tBRmhheTkyem5UaVFSQUFBTHhKR3NDY0J3TEo2RENiRERrZ2hBT0Q0K1ZQQTA4OEJSUUNRd044RHdKSmFEMmxESDBqakJBQUFBZ2tBbGpOaXQrNUVBTmlkQUlDSlZnbU5WYTRUdUo0QVlDa0dFVUFiQWdBQUFna0FsbUgzRDlDT0FJQUxCQWV3TXdFQUFJRUVBRXV3RzUvUGV3QjdFUUFBRUVnQVVONnVPODlkWHhld0JnRUFBSUVFQUtYTjNpWFAvdmNEOUNJQUFDQ1FBS0FzdSs5NnZDZXdEd0VBQUlFRUFDWFphUUwwSlFEZ0ZXSUUySkVBb0J3REY2QS9BUUFUaUJ4Z05nRUEzRVM4d0I0RUFLVVlMby83OE9YVDdFc0FGaUFBNEFyQ0JOaU5BS0FNUXhaZ0hBRUFHM0liQUhpTkFLQUV1MytBc1FRQWNEUEJCdXNUQUV4bm1BQ01Kd0RnU3ExQ1JmQUFGUWdBcGpJTUFlWVFBTENSODZmLy9SSUFlSWtBQUlCQUFvQnBIUCt2emZzSGF4TUFjQU5ERDlpRkFHQUtneFJnTGdFQUFJRUVBTVBaL1kvamx3REFKUUlBQmhJL1FCVUNnS0YyR0lBN3ZJWldyQVdzU3dDd25kUmo3OVRYRGR4SEFEQ00zU0pBSFFJQUFBSUpBTFp5T2daM0hQNmJ0UUNlSXdBWXd2RS9RQzBDZ0cyTTNPa0ttdCtzQmF4SkFOQ2RBUUZRandCZ0N5dmM1eFpDUUNVQ2dLNE1QWUNhQkFETHU3VDdYK0ZVb0pYWFhtdlNXZ0RYRVFCMHMvdnVmL2ZYZHd0ckFlc1JBQ3pOemhiZ1BnS0FMdXdJQVdvVEFBQVFTQURRM0tqZC96WEgvMjRSL0dZdGdITUNBQjV3YmV5NEpRSlVJd0JZa3Qxc1BTSUgxaUlBYU1vUUdFOE1BZmNRQUN6SHdBTjQzTHZaRjVEcTBrNTU1ZUZXZGZmLzRjdW5zdGNHU1hiODNsdVpBQmpvbWlGa1VMM01GOFZqVm95aDFhNlgyNTIveC82TWorTVd3Q0MreFBibHZlM2orOWR2MWphUTkzd2NBVENBRDNRYmRnYjF0ZmlzRy94NC84Y1FBSjM1SU1QMS9Ibmh4R2VoUHdIUWtROXdPeXZ2L24wT3JtT2RlTXBub2k4QjBJa1BiaTByQjBRQ2YxNjR4R2VqSHdFQURjejZrcm9uYktyRmtDOTRtRU1BVUY2MWdVVTdoai9NSXdBNjhLVkdNdjhIU2JUbXM5S0hBS0EwdS84OStVS0grUVFBTWNSRURZWS8xQ0FBS0d1MWdXMndBU3NSQUJCb1ZseUpKS2hEQUZEU2Fydi9Td3k4MzZ3RjFDSUFPdGhsZU1HOW5nNTd3NTlIK0U3dFF3QlFUczgvN0R0OWthenlXZ3gvcUVrQUFOMFkvbENYQU9oa2xkMVpKUisrZkZwKzNReTgzNndGTGF6K25WQ1pBT2pJQi9kNjFtbzhhMDUxUHFOOUNZRE9mSUJmWjQyQXAzd3Y5Q2NBQnZCQmZ0NE9SLzVBZTc0WHhoQUFnL2hBL3paNzhIc3ZvQzUvUHNkNU4vc0NrcHgvc0JNZmtFcjVnLzM5Njdmanc1ZFBrZTh4M0NQbHU2RWFBVENKRHp5MDRjOFMzTWN0QUZoUXE2RzMrdkJjL2ZwaEpnRUFMTW53aDhjSUFDSVpIbXZ6L3NIakJBQjA0QUZBb0RvQkFDekY3aC9hRUFEQU1neC9hRWNBUUxoVmh1b3Exd21yRUFERU1sRFc0YjJDOWdRQVVKcmhEMzBJQUZoTTBrQk1lcTB3bWdBQVNqTDhvUzhCQUpSaitFTi9BZ0FvTlhBclhRdnNUQUFRemJDcHhmc0I0d2dBb0FUREg4WVNBTUIwaGorTUp3Q0FxUXgvbUVNQXdFSjJHNWE3dlI1WWlRQWduaUgwMCtoMXNPNHdsd0FBZ0VBQ0FQaEw3OTI1M1QvTUp3Q0FYMDZEK2Z2WGI5My9IY0JjQWdENFE4OEJiZmhESFFJQURvTnBCR3NNdFFnQTRDK3RoN1hoRC9VSUFLQXJ3eDlxRWdDd2lCVi9wMi80UTEwQ0FMam9rUUZ1K0VOdDcyWmZBRkRiclQ4Tk5QaGhEVy9lZi83NFkvWkZRQlU5Zi8vK3FDcUQ5ZElhVmJrKzREcE9BSUNiR1BTd0I4OEFBRUFnQVFBQWdRUUFBQVFTQUhERy9XMGdoUUNBQlFnVG9EVUJBQUNCQkFBQUJCSUFBQkJJQU1BVDdyY0RDUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFVNTZGRW9BY0JBTTh3ZElIZENRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFMakFnNERBemdRQUFBUVNBQUFRU0FCQVlXNURBTDBJQUFBSUpBRGdCWGJnd0s0RUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBUENLV2I4RThBc0VvQ2NCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBVi9CQUhyQWJBUUFBZ1FRQUFBUVNBQUFRU0FCQVFaNDVBSG9UQUhBbFF4bllpUUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQWJ1Q1hBTUF1QkFBQUJCSUFVSXhUQm1BRUFRQUFnUVFBQUFRU0FIQWpSL1RBRGdRQUFBUVNBQUFRNk0zN3p4OS96TDRJV05YM3I5K2EvdSs1dlFDTTRnUUFBQUlKQUhoQXl4MjczVDh3a2dBQWdFQUNBQjdVWXVkdTl3K01KZ0NnZ1VjR3VPRVB6T0JYQU5EWXRiOE1NUGlCbVFRQWRISXBCQXgrb0FJQkFBQ0JQQU1BQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkRvN1gvLy9QdG05a1VBQU9QODk4Ky9iNXdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkhwN0hEOS9Eemo3UWdDQS9rNHozd2tBQUFRU0FBQVFTQUFBUUNBQkFBQ0JmZ1dBQndFQllHL25zOTRKQUFBRUVnQUFFRWdBQUVDZ1B3TEFjd0FBc0tlbk05NEpBQUFFRWdBQUVFZ0FBRUNndndMQWN3QUFzSmZuWnJzVEFBQUlKQUFBSU5DekFlQTJBQURzNGRKTWR3SUFBSUVFQUFBRXVoZ0FiZ01Bd05wZW11Vk9BQUFna0FBQWdFQXZCb0RiQUFDd3B0ZG11Qk1BQUFqMGFnQTRCUUNBdFZ3enU1MEFBRUFnQVFBQWdhNEtBTGNCQUdBTjE4NXNKd0FBRU9qcUFIQUtBQUMxM1RLcm5RQUFRS0NiQXNBcEFBRFVkT3VNZGdJQUFJRnVEZ0NuQUFCUXl6MnoyUWtBQUFTNkt3Q2NBZ0JBRGZmT1pDY0FBQkRvN2dCd0NnQUFjejB5aXg4NkFSQUJBRERIb3pQWUxRQUFDUFJ3QURnRkFJQ3hXc3hlSndBQUVLaEpBRGdGQUlBeFdzM2NaaWNBSWdBQSttbzVhOTBDQUlCQVRRUEFLUUFBOU5GNnhqWS9BUkFCQU5CV2o5bmE1UmFBQ0FDQU5uck5WTThBQUVDZ2JnSGdGQUFBSHROemxuWTlBUkFCQUhDZjNqTzAreTBBRVFBQXR4a3hPejBEQUFDQmhnU0FVd0FBdU02b21UbnNCRUFFQU1ETFJzN0tvYmNBUkFBQVBHLzBqQnorRElBSUFJQS96WmlOVXg0Q0ZBRUE4Tk9zbVRqdFZ3QWlBSUIwTTJmaDFKOEJpZ0FBVXMyZWdkUC9Ib0RaQ3dBQW8xV1lmZE1ENERocUxBUUFqRkJsNXBVSWdPT29zeUFBMEV1bFdWY21BSTZqMXNJQVFFdlZabHlwQURpT2Vnc0VBSStxT052S0JjQngxRndvQUxoSDFabFdNZ0NPbys2Q0FjQzFLcyt5c2dGd0hMVVhEZ0JlVW4yR2xRNkE0NmkvZ0FEdzFBcXpxL3dGbm52LytlT1AyZGNBQUplc01QaFB5cDhBbkZ0cFlRSElzdHFNV2lvQWptTzlCUVpnZnl2T3B1VXUrSnhiQWdETXRPTGdQMW51Qk9EY3lnc1B3TnBXbjBGTEI4QnhyUDhHQUxDZUhXYlA4aS9nbkZzQ0FQUzB3K0EvV2Y0RTROeE9id3dBdGV3Mlk3WjZNZWVjQmdEUXdtNkQvMlRMRjNWT0NBQndqMTBILzhsV3R3Q2VzL3NiQ0VCN0NiTmoreGQ0em1rQUFDOUpHUHduTVMvMG5CQUE0RnpTNEQrSmU4SG5oQUJBdHNUQmZ4TDd3czhKQVlBc3lZUC9KSDRCemdrQmdMMFovTDlaaUF2RUFNQWVEUDNuV1pSWENBR0FOUm44TDdNNE54QURBTFVaK3RlelVIY1NBd0ExR1ByM3NXZ05pQUdBc1F6OXgxbkFEZ1FCUUZzR2Zuc1dkQUJCQUhBYkE3OC9DenlKS0FENHliQ2Z3NklYSlJDQVhSandOZjBQRkxIN3NkNE1vT0VBQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAiYW55In0sIHsic3JjIjogImRhdGE6aW1hZ2UvcG5nO2Jhc2U2NCxpVkJPUncwS0dnb0FBQUFOU1VoRVVnQUFBTUFBQUFEQUNBWUFBQUJTM0d3SEFBQUZDa2xFUVZSNG5PM2RTMVlieVFKRlVjR3FOZ3pVSG9KcDJVTXdBelVUb0JwVjhwS3hrUElUa2ZHNWU3ZGVkYkFLN3NuSUZDNjloMU5ubnI1OWVXLzlHcWpuN2NmclErdlhjS25waXpGMlRxZTJVUnorQnhzOXR4d2R3MkYvbU9HenhsRWhWUDlEREo4OWFvZFE3WXNiUGlYVkNxSDRGelY4YWlvZHdtUEpMMmI4MUZaNlkwVnFNbnhhS0hFYTdENEJqSjlXU214dlZ3REdUMnQ3TjdnNUFPT25GM3UydUNrQTQ2YzNXemU1T2dEanAxZGJ0cmtxQU9PbmQyczN1amdBNDJjVWE3YTZLQURqWnpSTE4zczNBT05uVkV1MlcvU3ZRc0JvYmdiZzZzL283bTM0MHdDTW4xbmMyckpiSUtKZERjRFZuOWw4dG1rbkFOSCtDc0RWbjFsZDI3WVRnR2gvQk9EcXordytidHdKUUxUZkFiajZrK0p5NjA0QW9nbUFhSStuazlzZjhwdzM3d1FnbWdDSUpnQ2lDWUJvRHg2QVNlWUVJSm9BaUNZQW9nbUFhQUlnbWdDSTlrL3JGNURpMS9lZnYvLzM4OHZYaHErRVMwNkFBMXlPLzlvLzA0NEFLdnRzN0NMb2d3QXF1amR5RWJRbkFLSUpnR2dDSUpvQUd2TWMwSllBS2pIc01RaUFhQUlnbWdDSUpnQ2lDYUFESHBqYkVRRFJCRUEwQVZUZ2xtWWNBaUNhQUlnbWdFNjRiV3BEQUVRVEFORUVRRFFmaS9LQmp5L0o0Z1M0NE9OTDhnamdkSHZvdjc3L1hCWENubWdFZHp3Qi9PODhQcmM5V2VJRGNOdVRMVDZBcFlReHArZ0FqSnJvQUNBMmdGNnYvcjIrcmxuRkJ0Q0tkNW42RWhuQTFxdnMzazk3TnY3K1JBWUFad0lnV2x3QUhqSzVGQmZBQ0VSNm5LZ0FTZ3lyeE5md01OeVBxQURnbzVnQWxsNjVYWjJ6eEFTd2hQSG5pUWpnaUlkS3Z3UWJVMFFBUy9RMlVPOEVIVU1BRzNnbmFCN1RCN0Jrck1hWWEvb0F0aEJFanFrRGNCL05QVk1Ic0lTcmZiYXVBamgvQms4dmYyV2g1ZGMvNnM4NFNzbWZiVWxkZkRUaXRXL0tFZCtvVWxmL3JiOERlSDc1R3ZsQldqMTlCbE5YSjBCUGV2amhmS2JISyttb21nZlE2Z2ZaODhCdm1XbjRQZnk3TkErQTVYb1l6R3dpQXpqcTNyOGs0NitqZVFDajNvb2NaZWI3L1I1KzlzMERPTkx6eTlkVjMvUWpma0E5akNCWkYyK0Rua2RRODBwbmFQM282V2ZSUlFCblBYMWpSdUw3dGwzVUxWQU5yZjlER09QZlJ3QURNLzc5QkhCSHJ5UHI5WFdOUmdBZFdEdG00eTlIQUlNeC9ySUVNQkRqTDA4QWd6RCtPZ1N3UU92ZkNCdC9QUUtvcU1URHJmSFgxZFZ2Z2pING96a0JpQ1lBb2dsZ0liY21jeElBMFFSQU5BRVFUUUJFRTBBbEhwckhJSUFWakhvK0FpQ2FBSWdtQUtJSmdHZ0NXTW1EOEZ3RVFEUUJWT0NVR0ljQUtwajEwNXhuSkFDaUNZQm9BcWpBTThBNEJMQ0JnYzlEQUJ2ZCt2LytaUndDMk9IajJJMS9QQTlQMzc2OHQzNFIwSW9UZ0dnQ0lKb0FpQ1lBb2dtQWFBSWdtZ0NJSmdDaUNZQm9BaUNhQUlnbUFLSUpnR2dDSUpvQWlDWUFvZ21BYUFJZ21nQ0lKZ0NpUGI3OWVIMW8vU0tnaGJjZnJ3OU9BS0lKZ0dnQ0lKb0FpUFo0T3YzM01ORDZoY0NSenB0M0FoQk5BRVQ3SFlEYklGSmNidDBKUUxRL0FuQUtNTHVQRzNjQ0VPMnZBSndDek9yYXRwMEFSTHNhZ0ZPQTJYeTJhU2NBMFQ0TndDbkFMRzV0K2VZSklBSkdkMi9EYm9HSWRqY0Fwd0NqV3JMZFJTZUFDQmpOMHMwdXZnVVNBYU5ZczlWVnp3QWlvSGRyTjdyNklWZ0U5R3JMTmplOUN5UUNlck4xazV2ZkJoVUJ2ZGl6eFYyL0J4QUJyZTNkNE81ZmhJbUFWa3BzcitoNG43NTllUy81OWVDYWtoZmRvbjhWd21sQWJhVTNWbTJ3VGdOS3FuVnhyWDdGRmdKNzFMNnJPT3lXUlFpc2NkVHQ5T0gzN0VMZ2xxT2ZJNXMrdElxQjA2bnRteWZkdldzamlybjE5azdodnc2TWs5T1hqclo4QUFBQUFFbEZUa1N1UW1DQyIsICJzaXplcyI6ICIxOTJ4MTkyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAibWFza2FibGUifSwgeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFnQUFBQUlBQ0FZQUFBRDBlTlQ2QUFBUUtFbEVRVlI0bk8zZFM1SVRTUmFHMFFCakRBdUZKY0NJV2dLMVVHb0QxQUFUaUNTVnFZYy9ydnQvenJDdHF5dmtFcnFmZTRUb053Y2x2Zi84OGNmc2F3Qm80YjkvL24weit4cjRtemRsRWdNZTRDZUJNSWRGSDhDd0I3aU5LT2pQQW5kZzRBTzBKUWphczZBTkdQZ0FZd21DeDFuQU94bjZBRFdJZ2Z0WXRCc1krZ0MxaVlIcldhaFhHUG9BYXhJREw3TTRGeGo4QUhzUUFzK3pLR2NNZllDOWlZSGZMTVJoOEFPa0VRTGhBV0R3QTJSTERvSElGMjd3QTNBdU1RU2lYckRCRDhCTGtrSWc0b1VhL0FEY0lpRUUzczYrZ040TWZ3QnVsVEE3dGkyY2hEY1BnUDUyUFEzWTdrVVovQUQwc0ZzSWJIVUx3UEFIb0pmZFpzd1dOYlBibXdKQWJUdWNCaXgvQW1ENEF6RGFEck5uNlFEWTRRMEFZRTJyejZBbGp6QldYM1FBOXJMaUxZSGxUZ0FNZndDcVdYRTJMUlVBS3k0d0FCbFdtMUZMSEZtc3RxZ0FaRnZobGtENUV3RERINERWckRDN1NnZkFDZ3NJQU0rcFBzUEtCa0QxaFFPQTExU2VaU1VEb1BLQ0FjQXRxczYwY2dGUWRhRUE0RjRWWjF1cEFLaTRRQURRUXJVWlZ5WUFxaTBNQUxSV2FkYVZDSUJLQ3dJQVBWV1plZE1Eb01wQ0FNQW9GV2JmMUFDb3NBQUFNTVBzR1RndEFHYS9jQUNZYmVZc25CSUFoajhBL0RSckpnNFBBTU1mQVA0MFl6WU9EUURESHdDZU4zcEdEZ3NBd3g4QVhqWnlWZzRKQU1NZkFLNHphbVpPLzNzQUFJRHh1Z2VBM1Q4QTNHYkU3T3dhQUlZL0FOeW45d3p0RmdDR1B3QThwdWNzOVF3QUFBVHFFZ0IyL3dEUVJxK1oyandBREg4QWFLdkhiRzBhQUlZL0FQVFJlc1o2QmdBQUFqVUxBTHQvQU9pcjVheHRFZ0NHUHdDTTBXcm11Z1VBQUlFZURnQzdmd0FZcThYc2RRSUFBSUVlQ2dDN2Z3Q1k0OUVaZkhjQUdQNEFNTmNqczlndEFBQUlkRmNBMlAwRFFBMzN6bVFuQUFBUTZPWUFzUHNIZ0ZydW1jMU9BQUFnMEUwQllQY1BBRFhkT3FPZEFBQkFvS3NEd080ZkFHcTdaVlk3QVFDQVFGY0ZnTjAvQUt6aDJwbnRCQUFBQWdrQUFBajBhZ0E0L2dlQXRWd3p1NTBBQUVDZ0Z3UEE3aDhBMXZUYURIY0NBQUNCQkFBQUJMb1lBSTcvQVdCdEw4MXlKd0FBRUVnQUFFQ2dad1BBOFQ4QTdPSFNUSGNDQUFDQkJBQUFCUG9yQUJ6L0E4QmVucHZ0VGdBQUlKQUFBSUJBQWdBQUF2MFJBTzcvQThDZW5zNTRKd0FBRUVnQUFFQWdBUUFBZ1g0RmdQdi9BTEMzODFudkJBQUFBZ2tBQUFna0FBQWdrQUFBZ0VCdmo4TURnQUNRNGpUem5RQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVldVB2QUFDQVBFNEFBQ0NRQUFDQVFBSUFBQUlKQUFBSUpBQUFJSkFBQUlCQUFnQUFBZ2tBQUFna0FBQWcwTHZaRndEYzcvdlhiOC8rNXgrK2ZCcDhKY0JxL0ZYQXNLQkxnLzhwSVFCY0lnQmdJZGNPL3FlRUFQQ1Vad0JnRWZjTy8wZi9XV0JQQWdBVzBHS0Fpd0RnbkFBQWdFQUNBSXBydVhOM0NnQ2NDQUFBQ09SWEFGQll6eDI3WHdaQU5pY0FBQkJJQUFCQUlBRUFvVHdRQ05rRUFBQUVFZ0FBRUVnQVFGR082SUdlQkFBQUJCSUFBQkJJQUVBd3R4a2dsd0FBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQUNocjVkTDVmQWtBbUFRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQURnbHdBUVNBQUFRQ0FCQUFDQkJBQVU0emdlR0VFQUFFQWdBUUFBZ1FRQWNCeUhXdytRUmdBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUVBaEhzUURSaEVBd0M4Q0JISUlBQUFJSkFBQUlKQUFBSUJBQWdBQUFna0FBQWdrQUlBLytDVUFaQkFBQUJCSUFFQVJkdDdBU0FJQUFBSUpBQUFJSkFBQUlKQUFBUDdpZVFUWW53QUFnRUFDQUFBQ0NRQUFDQ1FBQUNDUUFJQUNQSFFIakNZQWdHZUpFdGliQUFDQVFBSUFBQUlKQUFBSTlHNzJCVUF2bCs1aGYvanlhZkNWQU5UejV2M25qejltWHdTMGRPM0RhNVZDb1BJRGQ1WFdDV2pIQ1FEYnVIV0ludjc3Qmh5UXlETUFiT0dSSFhUbDNUZEFMd0tBNWJVWTRETWpRSUFBTXdnQUFBZ2tBRmhheTkyem5UaVFSQUFBTHhKR3NDY0J3TEo2RENiRERrZ2hBT0Q0K1ZQQTA4OEJSUUNRd044RHdKSmFEMmxESDBqakJBQUFBZ2tBbGpOaXQrNUVBTmlkQUlDSlZnbU5WYTRUdUo0QVlDa0dFVUFiQWdBQUFna0FsbUgzRDlDT0FJQUxCQWV3TXdFQUFJRUVBRXV3RzUvUGV3QjdFUUFBRUVnQVVONnVPODlkWHhld0JnRUFBSUVFQUtYTjNpWFAvdmNEOUNJQUFDQ1FBS0FzdSs5NnZDZXdEd0VBQUlFRUFDWFphUUwwSlFEZ0ZXSUUySkVBb0J3REY2QS9BUUFUaUJ4Z05nRUEzRVM4d0I0RUFLVVlMby83OE9YVDdFc0FGaUFBNEFyQ0JOaU5BS0FNUXhaZ0hBRUFHM0liQUhpTkFLQUV1MytBc1FRQWNEUEJCdXNUQUV4bm1BQ01Kd0RnU3ExQ1JmQUFGUWdBcGpJTUFlWVFBTENSODZmLy9SSUFlSWtBQUlCQUFvQnBIUCt2emZzSGF4TUFjQU5ERDlpRkFHQUtneFJnTGdFQUFJRUVBTVBaL1kvamx3REFKUUlBQmhJL1FCVUNnS0YyR0lBN3ZJWldyQVdzU3dDd25kUmo3OVRYRGR4SEFEQ00zU0pBSFFJQUFBSUpBTFp5T2daM0hQNmJ0UUNlSXdBWXd2RS9RQzBDZ0cyTTNPa0ttdCtzQmF4SkFOQ2RBUUZRandCZ0N5dmM1eFpDUUNVQ2dLNE1QWUNhQkFETHU3VDdYK0ZVb0pYWFhtdlNXZ0RYRVFCMHMvdnVmL2ZYZHd0ckFlc1JBQ3pOemhiZ1BnS0FMdXdJQVdvVEFBQVFTQURRM0tqZC96WEgvMjRSL0dZdGdITUNBQjV3YmV5NEpRSlVJd0JZa3Qxc1BTSUgxaUlBYU1vUUdFOE1BZmNRQUN6SHdBTjQzTHZaRjVEcTBrNTU1ZUZXZGZmLzRjdW5zdGNHU1hiODNsdVpBQmpvbWlGa1VMM01GOFZqVm95aDFhNlgyNTIveC82TWorTVd3Q0MreFBibHZlM2orOWR2MWphUTkzd2NBVENBRDNRYmRnYjF0ZmlzRy94NC84Y1FBSjM1SU1QMS9Ibmh4R2VoUHdIUWtROXdPeXZ2L24wT3JtT2RlTXBub2k4QjBJa1BiaTByQjBRQ2YxNjR4R2VqSHdFQURjejZrcm9uYktyRmtDOTRtRU1BVUY2MWdVVTdoai9NSXdBNjhLVkdNdjhIU2JUbXM5S0hBS0EwdS84OStVS0grUVFBTWNSRURZWS8xQ0FBS0d1MWdXMndBU3NSQUJCb1ZseUpKS2hEQUZEU2Fydi9Td3k4MzZ3RjFDSUFPdGhsZU1HOW5nNTd3NTlIK0U3dFF3QlFUczgvN0R0OWthenlXZ3gvcUVrQUFOMFkvbENYQU9oa2xkMVpKUisrZkZwKzNReTgzNndGTGF6K25WQ1pBT2pJQi9kNjFtbzhhMDUxUHFOOUNZRE9mSUJmWjQyQXAzd3Y5Q2NBQnZCQmZ0NE9SLzVBZTc0WHhoQUFnL2hBL3paNzhIc3ZvQzUvUHNkNU4vc0NrcHgvc0JNZmtFcjVnLzM5Njdmanc1ZFBrZTh4M0NQbHU2RWFBVENKRHp5MDRjOFMzTWN0QUZoUXE2RzMrdkJjL2ZwaEpnRUFMTW53aDhjSUFDSVpIbXZ6L3NIakJBQjA0QUZBb0RvQkFDekY3aC9hRUFEQU1neC9hRWNBUUxoVmh1b3Exd21yRUFERU1sRFc0YjJDOWdRQVVKcmhEMzBJQUZoTTBrQk1lcTB3bWdBQVNqTDhvUzhCQUpSaitFTi9BZ0FvTlhBclhRdnNUQUFRemJDcHhmc0I0d2dBb0FUREg4WVNBTUIwaGorTUp3Q0FxUXgvbUVNQXdFSjJHNWE3dlI1WWlRQWduaUgwMCtoMXNPNHdsd0FBZ0VBQ0FQaEw3OTI1M1QvTUp3Q0FYMDZEK2Z2WGI5My9IY0JjQWdENFE4OEJiZmhESFFJQURvTnBCR3NNdFFnQTRDK3RoN1hoRC9VSUFLQXJ3eDlxRWdDd2lCVi9wMi80UTEwQ0FMam9rUUZ1K0VOdDcyWmZBRkRiclQ4Tk5QaGhEVy9lZi83NFkvWkZRQlU5Zi8vK3FDcUQ5ZElhVmJrKzREcE9BSUNiR1BTd0I4OEFBRUFnQVFBQWdRUUFBQVFTQUhERy9XMGdoUUNBQlFnVG9EVUJBQUNCQkFBQUJCSUFBQkJJQU1BVDdyY0RDUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFVNTZGRW9BY0JBTTh3ZElIZENRQUFDQ1FBQUNDUUFBQ0FRQUlBQUFJSkFMakFnNERBemdRQUFBUVNBQUFRU0FCQVlXNURBTDBJQUFBSUpBRGdCWGJnd0s0RUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBUENLV2I4RThBc0VvQ2NCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBVi9CQUhyQWJBUUFBZ1FRQUFBUVNBQUFRU0FCQVFaNDVBSG9UQUhBbFF4bllpUUFBZ0VBQ0FBQUNDUUFBQ0NRQUFDQ1FBQUNBUUFJQWJ1Q1hBTUF1QkFBQUJCSUFVSXhUQm1BRUFRQUFnUVFBQUFRU0FIQWpSL1RBRGdRQUFBUVNBQUFRNk0zN3p4OS96TDRJV05YM3I5K2EvdSs1dlFDTTRnUUFBQUlKQUhoQXl4MjczVDh3a2dBQWdFQUNBQjdVWXVkdTl3K01KZ0NnZ1VjR3VPRVB6T0JYQU5EWXRiOE1NUGlCbVFRQWRISXBCQXgrb0FJQkFBQ0JQQU1BQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkJJQUFCQUlBRUFBSUVFQUFBRUVnQUFFRWdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkJJQUFCQklBQUJBSUFFQUFJRUVBQUFFRWdBQUVFZ0FBRUFnQVFBQWdRUUFBQVFTQUFBUVNBQUFRQ0FCQUFDQkJBQUFCQklBQUJCSUFBQkFJQUVBQUlFRUFBQUVFZ0FBRUVnQUFFQWdBUUFBZ1FRQUFBUVNBQUFRU0FBQVFDQUJBQUNCQkFBQUJCSUFBQkRvN1gvLy9QdG05a1VBQU9QODk4Ky9iNXdBQUVBZ0FRQUFnUVFBQUFRU0FBQVFTQUFBUUNBQkFBQ0JCQUFBQkhwN0hEOS9Eemo3UWdDQS9rNHozd2tBQUFRU0FBQVFTQUFBUUNBQkFBQ0JmZ1dBQndFQllHL25zOTRKQUFBRUVnQUFFRWdBQUVDZ1B3TEFjd0FBc0tlbk05NEpBQUFFRWdBQUVFZ0FBRUNndndMQWN3QUFzSmZuWnJzVEFBQUlKQUFBSU5DekFlQTJBQURzNGRKTWR3SUFBSUVFQUFBRXVoZ0FiZ01Bd05wZW11Vk9BQUFna0FBQWdFQXZCb0RiQUFDd3B0ZG11Qk1BQUFqMGFnQTRCUUNBdFZ3enU1MEFBRUFnQVFBQWdhNEtBTGNCQUdBTjE4NXNKd0FBRU9qcUFIQUtBQUMxM1RLcm5RQUFRS0NiQXNBcEFBRFVkT3VNZGdJQUFJRnVEZ0NuQUFCUXl6MnoyUWtBQUFTNkt3Q2NBZ0JBRGZmT1pDY0FBQkRvN2dCd0NnQUFjejB5aXg4NkFSQUJBRERIb3pQWUxRQUFDUFJ3QURnRkFJQ3hXc3hlSndBQUVLaEpBRGdGQUlBeFdzM2NaaWNBSWdBQSttbzVhOTBDQUlCQVRRUEFLUUFBOU5GNnhqWS9BUkFCQU5CV2o5bmE1UmFBQ0FDQU5uck5WTThBQUVDZ2JnSGdGQUFBSHROemxuWTlBUkFCQUhDZjNqTzAreTBBRVFBQXR4a3hPejBEQUFDQmhnU0FVd0FBdU02b21UbnNCRUFFQU1ETFJzN0tvYmNBUkFBQVBHLzBqQnorRElBSUFJQS96WmlOVXg0Q0ZBRUE4Tk9zbVRqdFZ3QWlBSUIwTTJmaDFKOEJpZ0FBVXMyZWdkUC9Ib0RaQ3dBQW8xV1lmZE1ENERocUxBUUFqRkJsNXBVSWdPT29zeUFBMEV1bFdWY21BSTZqMXNJQVFFdlZabHlwQURpT2Vnc0VBSStxT052S0JjQngxRndvQUxoSDFabFdNZ0NPbys2Q0FjQzFLcyt5c2dGd0hMVVhEZ0JlVW4yR2xRNkE0NmkvZ0FEdzFBcXpxL3dGbm52LytlT1AyZGNBQUplc01QaFB5cDhBbkZ0cFlRSElzdHFNV2lvQWptTzlCUVpnZnl2T3B1VXUrSnhiQWdETXRPTGdQMW51Qk9EY3lnc1B3TnBXbjBGTEI4QnhyUDhHQUxDZUhXYlA4aS9nbkZzQ0FQUzB3K0EvV2Y0RTROeE9id3dBdGV3Mlk3WjZNZWVjQmdEUXdtNkQvMlRMRjNWT0NBQndqMTBILzhsV3R3Q2VzL3NiQ0VCN0NiTmoreGQ0em1rQUFDOUpHUHduTVMvMG5CQUE0RnpTNEQrSmU4SG5oQUJBdHNUQmZ4TDd3czhKQVlBc3lZUC9KSDRCemdrQmdMMFovTDlaaUF2RUFNQWVEUDNuV1pSWENBR0FOUm44TDdNNE54QURBTFVaK3RlelVIY1NBd0ExR1ByM3NXZ05pQUdBc1F6OXgxbkFEZ1FCUUZzR2Zuc1dkQUJCQUhBYkE3OC9DenlKS0FENHliQ2Z3NklYSlJDQVhSandOZjBQRkxIN3NkNE1vT0VBQUFBQVNVVk9SSzVDWUlJPSIsICJzaXplcyI6ICI1MTJ4NTEyIiwgInR5cGUiOiAiaW1hZ2UvcG5nIiwgInB1cnBvc2UiOiAibWFza2FibGUifV19">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFCklEQVR4nO3dS1YbyQJFUcGqNgzUHoJp2UMwAzUToBpV8pKxkPITkfG5e7dedbAK7snIFC69h1Nnnr59eW/9Gqjn7cfrQ+vXcKnpizF2Tqe2URz+Bxs9txwdw2F/mOGzxlEhVP9DDJ89aodQ7YsbPiXVCqH4FzV8aiodwmPJL2b81FZ6Y0VqMnxaKHEa7D4BjJ9WSmxvVwDGT2t7N7g5AOOnF3u2uCkA46c3Wze5OgDjp1dbtrkqAOOnd2s3ujgA42cUa7a6KADjZzRLN3s3AONnVEu2W/SvQsBobgbg6s/o7m340wCMn1nc2rJbIKJdDcDVn9l8tmknANH+CsDVn1ld27YTgGh/BODqz+w+btwJQLTfAbj6k+Jy604AogmAaI+nk9sf8pw37wQgmgCIJgCiCYBoDx6ASeYEIJoAiCYAogmAaAIgmgCI9k/rF5Di1/efv//388vXhq+ES06AA1yO/9o/044AKvts7CLogwAqujdyEbQnAKIJgGgCIJoAGvMc0JYAKjHsMQiAaAIgmgCIJgCiCaADHpjbEQDRBEA0AVTglmYcAiCaAIgmgE64bWpDAEQTANEEQDQfi/KBjy/J4gS44ONL8gjgdHvov77/XBXCnmgEdzwB/O88Prc9WeIDcNuTLT6ApYQxp+gAjJroACA2gF6v/r2+rlnFBtCKd5n6EhnA1qvs3k97Nv7+RAYAZwIgWlwAHjK5FBfACER6nKgASgyrxNfwMNyPqADgo5gAll65XZ2zxASwhPHniQjgiIdKvwQbU0QAS/Q2UO8EHUMAG3gnaB7TB7BkrMaYa/oAthBEjqkDcB/NPVMHsISrfbauAjh/Bk8vf2Wh5dc/6s84SsmfbUldfDTitW/KEd+oUlf/rb8DeH75GvlBWj19BlNXJ0BPevjhfKbHK+momgfQ6gfZ88BvmWn4Pfy7NA+A5XoYzGwiAzjq3r8k46+jeQCj3oocZeb7/R5+9s0DONLzy9dV3/QjfkA9jCBZF2+DnkdQ80pnaP3o6WfRRQBnPX1jRuL7tl3ULVANrf9DGOPfRwADM/79BHBHryPr9XWNRgAdWDtm4y9HAIMx/rIEMBDjL08AgzD+OgSwQOvfCBt/PQKoqMTDrfHX1dVvgjH4ozkBiCYAoglgIbcmcxIA0QRANAEQTQBEE0AlHprHIIAVjHo+AiCaAIgmAKIJgGgCWMmD8FwEQDQBVOCUGIcAKpj105xnJACiCYBoAqjAM8A4BLCBgc9DABvd+v/+ZRwC2OHj2I1/PA9P3768t34R0IoTgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiPb79eH1o/SKghbcfrw9OAKIJgGgCIJoAiPZ4Ov33MND6hcCRzpt3AhBNAET7HYDbIFJcbt0JQLQ/AnAKMLuPG3cCEO2vAJwCzOratp0ARLsagFOA2Xy2aScA0T4NwCnALG5t+eYJIAJGd2/DboGIdjcApwCjWrLdRSeACBjN0s0uvgUSAaNYs9VVzwAioHdrN7r6IVgE9GrLNje9CyQCerN1k5vfBhUBvdizxV2/BxABre3d4O5fhImAVkpsr+h4n759eS/59eCakhfdon8VwmlAbaU3Vm2wTgNKqnVxrX7FFgJ71L6rOOyWRQiscdTt9OH37ELglqOfI5s+tIqB06ntmyfdvWsjirn19k7hvw6Mk9OXjrZ8AAAAAElFTkSuQmCC">
+<link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAYAAABS3GwHAAAFCklEQVR4nO3dS1YbyQJFUcGqNgzUHoJp2UMwAzUToBpV8pKxkPITkfG5e7dedbAK7snIFC69h1Nnnr59eW/9Gqjn7cfrQ+vXcKnpizF2Tqe2URz+Bxs9txwdw2F/mOGzxlEhVP9DDJ89aodQ7YsbPiXVCqH4FzV8aiodwmPJL2b81FZ6Y0VqMnxaKHEa7D4BjJ9WSmxvVwDGT2t7N7g5AOOnF3u2uCkA46c3Wze5OgDjp1dbtrkqAOOnd2s3ujgA42cUa7a6KADjZzRLN3s3AONnVEu2W/SvQsBobgbg6s/o7m340wCMn1nc2rJbIKJdDcDVn9l8tmknANH+CsDVn1ld27YTgGh/BODqz+w+btwJQLTfAbj6k+Jy604AogmAaI+nk9sf8pw37wQgmgCIJgCiCYBoDx6ASeYEIJoAiCYAogmAaAIgmgCI9k/rF5Di1/efv//388vXhq+ES06AA1yO/9o/044AKvts7CLogwAqujdyEbQnAKIJgGgCIJoAGvMc0JYAKjHsMQiAaAIgmgCIJgCiCaADHpjbEQDRBEA0AVTglmYcAiCaAIgmgE64bWpDAEQTANEEQDQfi/KBjy/J4gS44ONL8gjgdHvov77/XBXCnmgEdzwB/O88Prc9WeIDcNuTLT6ApYQxp+gAjJroACA2gF6v/r2+rlnFBtCKd5n6EhnA1qvs3k97Nv7+RAYAZwIgWlwAHjK5FBfACER6nKgASgyrxNfwMNyPqADgo5gAll65XZ2zxASwhPHniQjgiIdKvwQbU0QAS/Q2UO8EHUMAG3gnaB7TB7BkrMaYa/oAthBEjqkDcB/NPVMHsISrfbauAjh/Bk8vf2Wh5dc/6s84SsmfbUldfDTitW/KEd+oUlf/rb8DeH75GvlBWj19BlNXJ0BPevjhfKbHK+momgfQ6gfZ88BvmWn4Pfy7NA+A5XoYzGwiAzjq3r8k46+jeQCj3oocZeb7/R5+9s0DONLzy9dV3/QjfkA9jCBZF2+DnkdQ80pnaP3o6WfRRQBnPX1jRuL7tl3ULVANrf9DGOPfRwADM/79BHBHryPr9XWNRgAdWDtm4y9HAIMx/rIEMBDjL08AgzD+OgSwQOvfCBt/PQKoqMTDrfHX1dVvgjH4ozkBiCYAoglgIbcmcxIA0QRANAEQTQBEE0AlHprHIIAVjHo+AiCaAIgmAKIJgGgCWMmD8FwEQDQBVOCUGIcAKpj105xnJACiCYBoAqjAM8A4BLCBgc9DABvd+v/+ZRwC2OHj2I1/PA9P3768t34R0IoTgGgCIJoAiCYAogmAaAIgmgCIJgCiCYBoAiCaAIgmAKIJgGgCIJoAiCYAogmAaAIgmgCIJgCiPb79eH1o/SKghbcfrw9OAKIJgGgCIJoAiPZ4Ov33MND6hcCRzpt3AhBNAET7HYDbIFJcbt0JQLQ/AnAKMLuPG3cCEO2vAJwCzOratp0ARLsagFOA2Xy2aScA0T4NwCnALG5t+eYJIAJGd2/DboGIdjcApwCjWrLdRSeACBjN0s0uvgUSAaNYs9VVzwAioHdrN7r6IVgE9GrLNje9CyQCerN1k5vfBhUBvdizxV2/BxABre3d4O5fhImAVkpsr+h4n759eS/59eCakhfdon8VwmlAbaU3Vm2wTgNKqnVxrX7FFgJ71L6rOOyWRQiscdTt9OH37ELglqOfI5s+tIqB06ntmyfdvWsjirn19k7hvw6Mk9OXjrZ8AAAAAElFTkSuQmCC">
+<meta name="theme-color" content="#0E7C6B">
+<meta name="apple-mobile-web-app-title" content="健康365">
+<title>健康365</title>
+<script>(function(){try{var t=localStorage.getItem('saude365_theme');if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+<style>
+:root{
+  --bg:#F3F7F5; --card:#FFFFFF; --ink:#1B2B28; --sub:#5D6F6B; --line:#E2EAE7;
+  --teal:#0E7C6B; --teal-soft:#E3F1EE;
+  --c-pa:#C24941; --c-fc:#D07137; --c-sono:#5560A4; --c-ali:#A8821F;
+  --c-exe:#2E7D4F; --c-men:#7A5AA6; --c-sup:#3C7EA6;
+  --c-peso:#B36B2E; --c-glic:#B23E7A;
+  --r:14px;
+}
+html[data-theme="dark"]{
+  --bg:#0F1614; --card:#182420; --ink:#E8F2EF; --sub:#93A6A0; --line:#2A3833;
+  --teal:#33C7AC; --teal-soft:#153029;
+  --c-exe:#4CAF74; --c-sup:#5AA0D6; --c-men:#A88AD9;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Hiragino Sans","Noto Sans JP",sans-serif;
+  background:var(--bg); color:var(--ink); font-size:16px; line-height:1.45;
+  padding-bottom:calc(76px + env(safe-area-inset-bottom));
+}
+header{
+  padding:18px 18px 10px; background:var(--bg);
+}
+.brand{font-size:13px;font-weight:700;letter-spacing:.14em;color:var(--teal);text-transform:uppercase}
+.today{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:2px}
+.screen{display:none;padding:0 14px 20px}
+.screen.active{display:block}
+.card{
+  background:var(--card); border:1px solid var(--line); border-radius:var(--r);
+  padding:14px 14px; margin-bottom:12px;
+}
+.card h2{font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--sub);margin-bottom:10px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.tappable{cursor:pointer}
+.tappable:active{opacity:.6}
+.stale-note{font-size:12px;color:#B3352C;margin-top:6px}
+.stat .lab{display:flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub)}
+.dot{width:8px;height:8px;border-radius:50%}
+.stat .val{font-size:24px;font-weight:800;letter-spacing:-.02em;margin-top:4px;font-variant-numeric:tabular-nums}
+.stat .val small{font-size:13px;font-weight:600;color:var(--sub)}
+.stat .when{font-size:12px;color:var(--sub);margin-top:2px}
+.empty{color:var(--sub);font-size:14px}
+.insight{
+  background:var(--teal-soft); border:1px solid #C8E4DE; border-radius:var(--r);
+  padding:12px 14px; margin-bottom:12px; font-size:14px; color:#0B5E52;
+}
+.insight b{font-variant-numeric:tabular-nums}
+button{font:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.btn-primary{
+  width:100%; padding:15px; border:none; border-radius:var(--r);
+  background:var(--teal); color:#fff; font-size:17px; font-weight:700;
+}
+.btn-primary:active{opacity:.85}
+.btn-ghost{
+  padding:10px 12px; border:1px solid var(--line); border-radius:10px;
+  background:var(--card); color:var(--ink); font-size:14px; font-weight:600;
+}
+.btn-mini{
+  padding:6px 10px; border:1px solid var(--line); border-radius:8px;
+  background:var(--card); color:var(--teal); font-size:13px; font-weight:700;
+}
+.btn-danger{color:#B3352C;border-color:#EBD2CF}
+/* form */
+label{display:block;font-size:13px;font-weight:700;color:var(--sub);margin:12px 0 5px}
+input[type=text],input[type=number],input[type=date],input[type=time],textarea,select{
+  width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:10px;
+  font:inherit; background:#fff; color:var(--ink);
+}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--teal);outline-offset:0;border-color:var(--teal)}
+textarea{min-height:64px;resize:vertical}
+.row{display:flex;gap:8px}
+.row>*{flex:1}
+.pa-row{display:flex;gap:8px;align-items:center;margin-bottom:8px}
+.pa-row input{flex:1}
+.pa-row .x{flex:0 0 auto;width:38px;height:38px;border-radius:10px;border:1px solid var(--line);background:#fff;color:#B3352C;font-weight:700}
+.moods{display:flex;gap:6px;flex-wrap:wrap}
+.mood{
+  flex:1; min-width:56px; padding:9px 4px; border:1px solid var(--line); border-radius:10px;
+  background:#fff; text-align:center; font-size:13px; font-weight:600; color:var(--sub);
+}
+.mood span{display:block;font-size:20px}
+.mood.sel{border-color:var(--teal);background:var(--teal-soft);color:var(--teal)}
+.section-tag{display:flex;align-items:center;gap:7px;margin:18px 0 2px}
+.section-tag .dot{width:9px;height:9px}
+.section-tag b{font-size:14px}
+/* history */
+details{border:1px solid var(--line);border-radius:var(--r);background:var(--card);margin-bottom:10px;overflow:hidden}
+summary{padding:12px 14px;font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary .n{font-size:12px;font-weight:700;color:var(--sub);background:var(--bg);border-radius:20px;padding:2px 9px}
+.month{border-top:1px solid var(--line)}
+.month>summary{font-size:14px;padding-left:20px}
+.day{border-top:1px solid var(--line);padding:10px 14px 12px 26px}
+.day h4{font-size:13px;color:var(--teal);margin-bottom:6px}
+.entry{border-left:3px solid var(--line);padding:6px 0 6px 10px;margin-bottom:8px}
+.entry .et{font-size:12px;color:var(--sub);display:flex;justify-content:space-between;gap:8px}
+.entry .eb{font-size:14px;margin-top:2px;white-space:pre-wrap}
+.chip{display:inline-block;font-size:11px;font-weight:700;padding:1px 8px;border-radius:20px;color:#fff;margin-right:6px}
+/* nav */
+nav{
+  position:fixed;left:0;right:0;bottom:0;display:flex;background:#fff;
+  border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom);z-index:10;
+}
+nav button{
+  flex:1;padding:9px 0 7px;border:none;background:none;color:var(--sub);
+  font-size:11px;font-weight:700;display:flex;flex-direction:column;align-items:center;gap:2px;
+}
+nav button .ic{font-size:20px;line-height:1}
+nav button.on{color:var(--teal)}
+svg.spark{width:100%;height:64px;display:block}
+.legend{display:flex;gap:14px;font-size:12px;color:var(--sub);margin-top:4px}
+.legend i{display:inline-block;width:14px;height:3px;border-radius:2px;vertical-align:middle;margin-right:4px}
+/* analises */
+.seg{display:flex;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:3px;margin-bottom:12px}
+.seg button{flex:1;padding:8px 0;border:none;background:none;border-radius:9px;font-size:14px;font-weight:700;color:var(--sub)}
+.seg button.on{background:var(--teal);color:#fff}
+svg.chart{width:100%;height:170px;display:block;touch-action:pan-y}
+.chart-hint{font-size:11px;color:var(--sub);margin-top:2px}
+.avg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+.comp{width:100%;border-collapse:collapse;font-size:14px}
+.comp th{font-size:12px;color:var(--sub);text-align:right;font-weight:700;padding:6px 4px;border-bottom:1px solid var(--line)}
+.comp th:first-child{text-align:left}
+.comp td{padding:8px 4px;text-align:right;border-bottom:1px solid var(--line);font-variant-numeric:tabular-nums}
+.comp td:first-child{text-align:left;font-weight:600}
+.comp tr:last-child td{border-bottom:none}
+.up{color:#B3352C;font-weight:700}
+.down{color:#2E7D4F;font-weight:700}
+.same{color:var(--sub)}
+.notice{background:#FFF7E8;border:1px solid #F0DFB8;border-radius:var(--r);padding:10px 12px;font-size:13px;color:#7A611F;margin-bottom:12px;display:none}
+.searchbar{display:flex;gap:8px;margin-bottom:12px}
+.searchbar input{flex:1}
+.result-hl{background:#FFE9A8;color:#1B2B28;border-radius:3px}
+.footer-tools{display:flex;gap:8px;margin-top:6px}
+@media (prefers-reduced-motion:no-preference){
+  .screen.active{animation:fade .18s ease}
+  @keyframes fade{from{opacity:0;transform:translateY(4px)}to{opacity:1}}
+}
+/* Relatório para impressão / salvar como PDF */
+.rp-h1{font-size:20px;font-weight:800;margin-bottom:2px}
+.rp-h1 small{display:block;font-size:14px;font-weight:600;color:#5D6F6B}
+.rp-meta{font-size:13px;color:#5D6F6B;margin-bottom:14px}
+.rp-section-title{font-size:14px;font-weight:800;margin:18px 0 6px;padding-bottom:4px;border-bottom:2px solid #1B2B28}
+.rp-section-title small{font-weight:600;color:#5D6F6B;font-size:12px}
+table.rp-table{width:100%;border-collapse:collapse;font-size:12px;margin-bottom:10px}
+table.rp-table th,table.rp-table td{border:1px solid #ccc;padding:4px 6px;text-align:left}
+table.rp-table th{background:#F0F0F0}
+table.rp-table td small,table.rp-table th small{display:block;color:#666;font-size:10px}
+.rp-avg-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-bottom:10px}
+.rp-avg-box{border:1px solid #ccc;border-radius:6px;padding:8px;text-align:center}
+.rp-avg-box .l{font-size:10px;color:#666}
+.rp-avg-box .l small{display:block}
+.rp-avg-box .v{font-size:16px;font-weight:800;margin-top:2px}
+@media print{
+  body *{visibility:hidden}
+  #printReport, #printReport *{visibility:visible}
+  #printReport{position:absolute;left:0;top:0;width:100%;padding:0;background:#fff}
+  #printReport, #printReport *{color:#1B2B28 !important;background-color:transparent !important}
+  nav{display:none}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">健康365</div>
+  <div class="today" id="todayLabel"></div>
+</header>
+
+<div class="notice" id="memNotice">
+  ⚠️このブラウザではデータを永続的に保存できませんでした。記録はこのセッション限りです。永続的に保存するには、ファイルをダウンロードしてスマートフォンのブラウザで開いてください。
+</div>
+
+<!-- ============ HOJE ============ -->
+<section class="screen active" id="scr-hoje">
+  <div id="insights"></div>
+  <div class="grid2">
+    <div class="stat" id="cardPA"><div class="lab"><span class="dot" style="background:var(--c-pa)"></span>血圧</div><div class="val" id="lastPA">—</div><div class="when" id="lastPAw"></div></div>
+    <div class="stat" id="cardFC"><div class="lab"><span class="dot" style="background:var(--c-fc)"></span>心拍数</div><div class="val" id="lastFC">—</div><div class="when" id="lastFCw"></div></div>
+    <div class="stat" id="cardSono"><div class="lab"><span class="dot" style="background:var(--c-sono)"></span>睡眠</div><div class="val" id="lastSono">—</div><div class="when" id="lastSonow"></div></div>
+    <div class="stat" id="cardExe"><div class="lab"><span class="dot" style="background:var(--c-exe)"></span>運動</div><div class="val" id="lastExe" style="font-size:16px">—</div><div class="when" id="lastExew"></div></div>
+  </div>
+  <div class="grid2" id="grid2Extra" style="display:none;margin-top:10px">
+    <div class="stat" id="cardPeso" style="display:none"><div class="lab"><span class="dot" style="background:var(--c-peso)"></span>体重</div><div class="val" id="lastPeso">—</div><div class="when" id="lastPesow"></div></div>
+    <div class="stat" id="cardGlic" style="display:none"><div class="lab"><span class="dot" style="background:var(--c-glic)"></span>血糖値</div><div class="val" id="lastGlic">—</div><div class="when" id="lastGlicw"></div></div>
+  </div>
+  <div class="card" id="cardAli" style="margin-top:12px">
+    <h2>最後の食事</h2>
+    <div id="lastAli" class="empty">まだ記録がありません。</div>
+    <div id="aliStale"></div>
+  </div>
+  <div class="card" id="paCard" style="display:none">
+    <h2>血圧 — 直近14件の記録</h2>
+    <svg class="spark" id="paSpark" viewBox="0 0 300 64" preserveAspectRatio="none"></svg>
+    <div class="legend"><span><i style="background:var(--c-pa)"></i>収縮期</span><span><i style="background:var(--c-sono)"></i>拡張期</span></div>
+  </div>
+  <button class="btn-primary" onclick="newRecord()">＋ 新規記録</button>
+  <div class="footer-tools">
+    <button class="btn-ghost" onclick="exportData()">⬇︎ バックアップ (JSON)</button>
+    <button class="btn-ghost" onclick="document.getElementById('importFile').click()">⬆︎ 復元</button>
+    <input type="file" id="importFile" accept=".json,application/json,text/plain" style="display:none" onchange="importData(this)">
+  </div>
+  <button class="btn-ghost" id="themeToggleBtn" style="width:100%;margin-top:8px" onclick="toggleTheme()">🌙 ダークモード</button>
+</section>
+
+<!-- ============ NOVO ============ -->
+<section class="screen" id="scr-novo">
+  <div class="card">
+    <div class="row">
+      <div><label for="fData">日付</label><input type="date" id="fData"></div>
+      <div><label for="fHora">時刻</label><input type="time" id="fHora"></div>
+    </div>
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-pa)"></span><b>血圧</b></div>
+    <div id="paList"></div>
+    <button class="btn-mini" onclick="addPARow()">＋ 測定を追加</button>
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-fc)"></span><b>心拍数</b></div>
+    <div id="fcList"></div>
+    <button class="btn-mini" onclick="addFCRow()">＋ 測定を追加</button>
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-peso)"></span><b>体重</b></div>
+    <input type="number" id="fPeso" inputmode="decimal" step="0.1" placeholder="kg">
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-glic)"></span><b>血糖値</b></div>
+    <input type="number" id="fGlic" inputmode="numeric" placeholder="mg/dL">
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-sono)"></span><b>睡眠</b></div>
+    <div class="row">
+      <div><label for="fSonoH">時間</label><input type="number" id="fSonoH" inputmode="numeric" min="0" max="23" placeholder="7"></div>
+      <div><label for="fSonoM">分</label><input type="number" id="fSonoM" inputmode="numeric" min="0" max="59" placeholder="30"></div>
+      <div><label for="fSonoQ">質</label>
+        <select id="fSonoQ"><option value="">—</option><option>良好</option><option>良い</option><option>普通</option><option>悪い</option></select>
+      </div>
+    </div>
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-ali)"></span><b>食事</b></div>
+    <textarea id="fAli" placeholder="例：おにぎり3個、ゆで卵2個、サラダ、プロテインバー15g…"></textarea>
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-exe)"></span><b>運動</b></div>
+    <textarea id="fExe" placeholder="例：上半身 — マシンベンチプレス3×10、ローイング3×12…（60分）"></textarea>
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-sup)"></span><b>サプリメント</b></div>
+    <input type="text" id="fSup" placeholder="例：B12、D3、K2">
+
+    <div class="section-tag"><span class="dot" style="background:var(--c-men)"></span><b>気分</b></div>
+    <div class="moods" id="moods">
+      <button type="button" class="mood" data-v="最高"><span>😄</span>最高</button>
+      <button type="button" class="mood" data-v="良い"><span>🙂</span>良い</button>
+      <button type="button" class="mood" data-v="普通"><span>😐</span>普通</button>
+      <button type="button" class="mood" data-v="疲れた"><span>😮‍💨</span>疲れた</button>
+      <button type="button" class="mood" data-v="ストレス"><span>😣</span>ストレス</button>
+      <button type="button" class="mood" data-v="悲しい"><span>😔</span>悲しい</button>
+    </div>
+
+    <label for="fObs">メモ</label>
+    <textarea id="fObs" placeholder="自由にメモ…"></textarea>
+
+    <div style="margin-top:16px">
+      <button class="btn-primary" id="saveBtn" onclick="saveEntry()">保存</button>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HISTÓRICO ============ -->
+<section class="screen" id="scr-hist">
+  <div id="histRoot"></div>
+</section>
+
+<!-- ============ ANÁLISES ============ -->
+<section class="screen" id="scr-anal">
+  <div class="seg" id="segPer">
+    <button data-p="7" class="on" onclick="setPer(7,this)">7日間</button>
+    <button data-p="30" onclick="setPer(30,this)">30日間</button>
+    <button data-p="90" onclick="setPer(90,this)">90日間</button>
+  </div>
+  <div id="analBody"></div>
+  <button class="btn-ghost" style="width:100%;margin-top:4px" onclick="openReport()">📄 医師向けレポートを作成</button>
+</section>
+
+<!-- ============ RELATÓRIO ============ -->
+<section class="screen" id="scr-relatorio">
+  <div style="display:flex;gap:8px;margin-bottom:12px">
+    <button class="btn-ghost" onclick="go('anal')">← 戻る</button>
+    <button class="btn-primary" style="flex:1" onclick="window.print()">🖨 印刷 / PDF保存</button>
+  </div>
+  <div id="printReport"></div>
+</section>
+
+<!-- ============ BUSCA ============ -->
+<section class="screen" id="scr-busca">
+  <div class="searchbar">
+    <input type="text" id="q" placeholder="バナナ、運動、悲しい…" onkeydown="if(event.key==='Enter')doSearch()">
+    <button class="btn-ghost" onclick="doSearch()">検索</button>
+  </div>
+  <div id="results"><div class="empty">検索したい言葉を入力してください。</div></div>
+</section>
+
+<nav>
+  <button id="nav-hoje" class="on" onclick="go('hoje')"><span class="ic">🏠</span>今日</button>
+  <button id="nav-novo" onclick="newRecord()"><span class="ic">➕</span>新規</button>
+  <button id="nav-anal" onclick="go('anal')"><span class="ic">📈</span>分析</button>
+  <button id="nav-hist" onclick="go('hist')"><span class="ic">📅</span>履歴</button>
+  <button id="nav-busca" onclick="go('busca')"><span class="ic">🔍</span>検索</button>
+</nav>
+
+<script>
+/* ---------- storage (localStorage + fallback memória) ---------- */
+const KEY='saude365_v1_ja';
+let MEM=null;
+function canStore(){try{localStorage.setItem('__t','1');localStorage.removeItem('__t');return true}catch(e){return false}}
+const HAS_LS=canStore();
+if(!HAS_LS)document.getElementById('memNotice').style.display='block';
+function load(){
+  if(HAS_LS){try{return JSON.parse(localStorage.getItem(KEY))||[]}catch(e){return[]}}
+  return MEM||[];
+}
+function persist(arr){
+  if(HAS_LS){localStorage.setItem(KEY,JSON.stringify(arr))}else{MEM=arr}
+}
+
+/* ---------- utilidades ---------- */
+const MESES=['1月','2月','3月','4月','5月','6月','7月','8月','9月','10月','11月','12月'];
+const DIAS=['日','月','火','水','木','金','土'];
+function pad(n){return String(n).padStart(2,'0')}
+function fmtDia(d){return MESES[d.getMonth()]+d.getDate()+'日（'+DIAS[d.getDay()]+'）'}
+function fmtHora(ts){const d=new Date(ts);return pad(d.getHours())+':'+pad(d.getMinutes())}
+function fmtCurto(ts){const d=new Date(ts);return pad(d.getDate())+'/'+pad(d.getMonth()+1)+' '+fmtHora(ts)}
+function relDate(ts){
+  const d=new Date(ts),now=new Date();
+  const sameDay=d.getFullYear()===now.getFullYear()&&d.getMonth()===now.getMonth()&&d.getDate()===now.getDate();
+  const y=new Date(now);y.setDate(y.getDate()-1);
+  const isYesterday=d.getFullYear()===y.getFullYear()&&d.getMonth()===y.getMonth()&&d.getDate()===y.getDate();
+  const hm=fmtHora(ts);
+  if(sameDay)return '今日 '+hm;
+  if(isYesterday)return '昨日 '+hm;
+  return fmtCurto(ts);
+}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+
+/* ---------- navegação ---------- */
+function go(s){
+  document.querySelectorAll('.screen').forEach(e=>e.classList.remove('active'));
+  document.querySelectorAll('nav button').forEach(e=>e.classList.remove('on'));
+  document.getElementById('scr-'+s).classList.add('active');
+  document.getElementById('nav-'+s)?.classList.add('on');
+  if(s==='hoje')renderHome();
+  if(s==='hist')renderHist();
+  if(s==='novo')initForm();
+  if(s==='anal')renderAnal();
+  window.scrollTo(0,0);
+}
+
+/* ---------- formulário ---------- */
+let selMood='';
+document.getElementById('moods').addEventListener('click',e=>{
+  const b=e.target.closest('.mood');if(!b)return;
+  document.querySelectorAll('.mood').forEach(m=>m.classList.remove('sel'));
+  b.classList.add('sel');selMood=b.dataset.v;
+});
+let editingId=null;
+function newRecord(){if(editingId)clearForm();go('novo')}
+function addPARow(sys,dia){
+  const div=document.createElement('div');div.className='pa-row';
+  div.innerHTML='<input type="number" inputmode="numeric" placeholder="収縮期" class="pa-s" value="'+(sys||'')+'">'+
+    '<input type="number" inputmode="numeric" placeholder="拡張期" class="pa-d" value="'+(dia||'')+'">'+
+    '<button type="button" class="x" onclick="this.parentNode.remove()">×</button>';
+  document.getElementById('paList').appendChild(div);
+}
+function addFCRow(v){
+  const div=document.createElement('div');div.className='pa-row fc-row';
+  div.innerHTML='<input type="number" inputmode="numeric" placeholder="bpm" class="fc-v" value="'+(v||'')+'">'+
+    '<button type="button" class="x" onclick="this.parentNode.remove()">×</button>';
+  document.getElementById('fcList').appendChild(div);
+}
+function fcArr(e){if(!e.fc)return[];return Array.isArray(e.fc)?e.fc:[e.fc]}
+function initForm(){
+  if(editingId)return; /* em edição, fillForm cuida de tudo */
+  const now=new Date();
+  document.getElementById('fData').value=now.getFullYear()+'-'+pad(now.getMonth()+1)+'-'+pad(now.getDate());
+  document.getElementById('fHora').value=pad(now.getHours())+':'+pad(now.getMinutes());
+  if(!document.querySelector('.pa-row:not(.fc-row)'))addPARow();
+  if(!document.querySelector('.fc-row'))addFCRow();
+  document.getElementById('saveBtn').textContent='保存';
+}
+function clearForm(){
+  document.getElementById('paList').innerHTML='';
+  document.getElementById('fcList').innerHTML='';
+  ['fSonoH','fSonoM','fAli','fExe','fSup','fObs','fPeso','fGlic'].forEach(i=>document.getElementById(i).value='');
+  document.getElementById('fSonoQ').value='';
+  document.querySelectorAll('.mood').forEach(m=>m.classList.remove('sel'));selMood='';
+  editingId=null;
+}
+function editEntry(id){
+  const e=load().find(x=>x.id===id);if(!e)return;
+  clearForm();editingId=id;
+  const d=new Date(e.ts);
+  document.getElementById('fData').value=d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+  document.getElementById('fHora').value=pad(d.getHours())+':'+pad(d.getMinutes());
+  (e.pa&&e.pa.length?e.pa:[null]).forEach(m=>addPARow(m&&m.s,m&&m.d));
+  const fcs=fcArr(e);(fcs.length?fcs:[null]).forEach(v=>addFCRow(v));
+  if(e.sonoMin){document.getElementById('fSonoH').value=Math.floor(e.sonoMin/60);document.getElementById('fSonoM').value=e.sonoMin%60}
+  if(e.sonoQ)document.getElementById('fSonoQ').value=e.sonoQ;
+  if(e.peso)document.getElementById('fPeso').value=e.peso;
+  if(e.glicose)document.getElementById('fGlic').value=e.glicose;
+  if(e.ali)document.getElementById('fAli').value=e.ali;
+  if(e.exe)document.getElementById('fExe').value=e.exe;
+  if(e.sup)document.getElementById('fSup').value=e.sup;
+  if(e.obs)document.getElementById('fObs').value=e.obs;
+  if(e.mental){const b=document.querySelector('.mood[data-v="'+e.mental+'"]');if(b){b.classList.add('sel');selMood=e.mental}}
+  document.getElementById('saveBtn').textContent='変更を保存';
+  go('novo');window.scrollTo(0,0);
+}
+function saveEntry(){
+  const d=document.getElementById('fData').value;
+  const h=document.getElementById('fHora').value||'12:00';
+  if(!d){alert('日付を入力してください。');return}
+  const ts=new Date(d+'T'+h).getTime();
+  const pa=[];
+  document.querySelectorAll('.pa-row:not(.fc-row)').forEach(r=>{
+    const s=parseInt(r.querySelector('.pa-s').value),di=parseInt(r.querySelector('.pa-d').value);
+    if(s&&di)pa.push({s:s,d:di});
+  });
+  const fc=[];
+  document.querySelectorAll('.fc-row .fc-v').forEach(i=>{
+    const v=parseInt(i.value);if(v)fc.push(v);
+  });
+  const sh=parseInt(document.getElementById('fSonoH').value)||0;
+  const sm=parseInt(document.getElementById('fSonoM').value)||0;
+  const pesoV=parseFloat(document.getElementById('fPeso').value);
+  const glicV=parseInt(document.getElementById('fGlic').value);
+  const e={
+    id:editingId||Date.now()+''+Math.floor(Math.random()*1000),
+    ts:ts,
+    pa:pa,
+    fc:fc,
+    sonoMin:(sh||sm)?sh*60+sm:null,
+    sonoQ:document.getElementById('fSonoQ').value||null,
+    peso:isFinite(pesoV)&&pesoV>0?pesoV:null,
+    glicose:isFinite(glicV)&&glicV>0?glicV:null,
+    ali:document.getElementById('fAli').value.trim()||null,
+    exe:document.getElementById('fExe').value.trim()||null,
+    sup:document.getElementById('fSup').value.trim()||null,
+    mental:selMood||null,
+    obs:document.getElementById('fObs').value.trim()||null
+  };
+  if(!e.pa.length&&!e.fc.length&&!e.sonoMin&&!e.peso&&!e.glicose&&!e.ali&&!e.exe&&!e.sup&&!e.mental&&!e.obs){
+    alert('少なくとも1つの項目を入力してください。');return;
+  }
+  let arr=load();
+  if(editingId)arr=arr.filter(x=>x.id!==editingId);
+  arr.push(e);arr.sort((a,b)=>a.ts-b.ts);persist(arr);
+  clearForm();
+  go('hoje');
+}
+function delEntry(id){
+  if(!confirm('この記録を削除しますか？'))return;
+  persist(load().filter(e=>e.id!==id));
+  renderHist();renderHome();
+}
+
+/* ---------- dashboard ---------- */
+function lastWith(arr,f){for(let i=arr.length-1;i>=0;i--){if(f(arr[i]))return arr[i]}return null}
+function minToHM(m){return Math.floor(m/60)+'h'+pad(m%60)}
+function makeTappable(cardId,entry){
+  const el=document.getElementById(cardId);
+  if(!el)return;
+  if(entry){
+    el.classList.add('tappable');
+    el.onclick=()=>editEntry(entry.id);
+  }else{
+    el.classList.remove('tappable');
+    el.onclick=null;
+  }
+}
+function renderHome(){
+  const arr=load();
+  const lp=lastWith(arr,e=>e.pa&&e.pa.length);
+  if(lp){const m=lp.pa[lp.pa.length-1];
+    document.getElementById('lastPA').innerHTML=m.s+'/'+m.d+' <small>mmHg</small>';
+    document.getElementById('lastPAw').textContent=relDate(lp.ts);
+  }else{document.getElementById('lastPA').textContent='—';document.getElementById('lastPAw').textContent=''}
+  makeTappable('cardPA',lp);
+  const lf=lastWith(arr,e=>fcArr(e).length);
+  if(lf){const f=fcArr(lf);document.getElementById('lastFC').innerHTML=f[f.length-1]+' <small>bpm</small>';document.getElementById('lastFCw').textContent=relDate(lf.ts)}
+  else{document.getElementById('lastFC').textContent='—';document.getElementById('lastFCw').textContent=''}
+  makeTappable('cardFC',lf);
+  const ls=lastWith(arr,e=>e.sonoMin);
+  if(ls){document.getElementById('lastSono').textContent=minToHM(ls.sonoMin);document.getElementById('lastSonow').textContent=(ls.sonoQ?ls.sonoQ+' · ':'')+relDate(ls.ts)}
+  else{document.getElementById('lastSono').textContent='—';document.getElementById('lastSonow').textContent=''}
+  makeTappable('cardSono',ls);
+  const le=lastWith(arr,e=>e.exe);
+  if(le){document.getElementById('lastExe').textContent=le.exe.length>34?le.exe.slice(0,34)+'…':le.exe;document.getElementById('lastExew').textContent=relDate(le.ts)}
+  else{document.getElementById('lastExe').textContent='—';document.getElementById('lastExew').textContent=''}
+  makeTappable('cardExe',le);
+  const lw=lastWith(arr,e=>e.peso);
+  const lg=lastWith(arr,e=>e.glicose);
+  if(lw||lg)document.getElementById('grid2Extra').style.display='grid';
+  if(lw){
+    document.getElementById('cardPeso').style.display='block';
+    document.getElementById('lastPeso').innerHTML=lw.peso+' <small>kg</small>';
+    document.getElementById('lastPesow').textContent=relDate(lw.ts);
+    makeTappable('cardPeso',lw);
+  }
+  if(lg){
+    document.getElementById('cardGlic').style.display='block';
+    document.getElementById('lastGlic').innerHTML=lg.glicose+' <small>mg/dL</small>';
+    document.getElementById('lastGlicw').textContent=relDate(lg.ts);
+    makeTappable('cardGlic',lg);
+  }
+  const la=lastWith(arr,e=>e.ali);
+  document.getElementById('lastAli').innerHTML=la?esc(la.ali)+' <span style="color:var(--sub);font-size:12px">('+relDate(la.ts)+')</span>':'<span class="empty">Nenhum registro ainda.</span>';
+  const staleEl=document.getElementById('aliStale');
+  if(la&&(Date.now()-la.ts)>24*3600*1000){
+    staleEl.innerHTML='<div class="stale-note">⏰過去24時間、食事の記録がありません。</div>';
+  }else{
+    staleEl.innerHTML='';
+  }
+  makeTappable('cardAli',la);
+  renderSpark(arr);
+  renderInsights(arr);
+}
+function renderSpark(arr){
+  const pts=[];
+  arr.forEach(e=>(e.pa||[]).forEach(m=>pts.push({s:m.s,d:m.d,ts:e.ts})));
+  const card=document.getElementById('paCard');
+  if(pts.length<2){card.style.display='none';return}
+  card.style.display='block';
+  const last=pts.slice(-14);
+  const all=last.flatMap(m=>[m.s,m.d]);
+  const mn=Math.min(...all)-5,mx=Math.max(...all)+5;
+  const n=last.length;
+  const X=i=>n===1?150:(i/(n-1))*292+4;
+  const Y=v=>60-((v-mn)/(mx-mn))*56;
+  const cPA=getComputedStyle(document.documentElement).getPropertyValue('--c-pa').trim();
+  const cSO=getComputedStyle(document.documentElement).getPropertyValue('--c-sono').trim();
+  const path=(k,c)=>'<polyline fill="none" stroke="'+c+'" stroke-width="2" stroke-linejoin="round" points="'+
+    last.map((m,i)=>X(i).toFixed(1)+','+Y(m[k]).toFixed(1)).join(' ')+'"/>';
+  document.getElementById('paSpark').innerHTML=
+    path('s',cPA)+path('d',cSO)+chartTouchOverlay('paSpark',[cPA,cSO]);
+  window.__charts=window.__charts||{};
+  window.__charts['paSpark']={
+    n, X, Y, L:4, R:296,
+    series:[{color:cPA,pts:last.map(m=>m.s)},{color:cSO,pts:last.map(m=>m.d)}],
+    labels: last.map(m=>relDate(m.ts)),
+    fmtY: v=>Math.round(v)
+  };
+  wireChart('paSpark');
+}
+/* ---------- insights (Fase 4) ---------- */
+function avg(a){return a.reduce((x,y)=>x+y,0)/a.length}
+function trendLine(cur,prev,min,label,unit,emoji,higherIsBetter){
+  if(cur.length<min||prev.length<min)return null;
+  const d=avg(cur)-avg(prev);
+  const thresh=unit==='min'?15:(unit==='kg'?0.3:2);
+  if(Math.abs(d)<thresh)return null;
+  const fmt=v=>unit==='min'?minToHM(Math.round(v)):(unit==='kg'?v.toFixed(1):Math.round(v));
+  const dr=fmt(Math.abs(d));
+  const dirUp=d>0;
+  const verbo=dirUp?'上昇':'低下';
+  const curTxt=fmt(avg(cur));
+  const prevTxt=fmt(avg(prev));
+  return emoji+'直近7日間の'+label+'は、前週と比べ<b>'+dr+(unit!=='min'?unit:'')+'</b>'+verbo+'しました（'+curTxt+' 対 '+prevTxt+'）。';
+}
+function renderInsights(arr){
+  const out=[];const now=Date.now(),W=7*864e5;
+  const cur=arr.filter(e=>e.ts>now-W),prev=arr.filter(e=>e.ts>now-2*W&&e.ts<=now-W);
+
+  /* pressão: sistólica e diastólica */
+  const sys=es=>es.flatMap(e=>(e.pa||[]).map(m=>m.s));
+  const dia=es=>es.flatMap(e=>(e.pa||[]).map(m=>m.d));
+  let t=trendLine(sys(cur),sys(prev),3,'収縮期血圧の平均','mmHg','🩺');
+  if(t)out.push(t);
+  t=trendLine(dia(cur),dia(prev),3,'拡張期血圧の平均','mmHg','🩺');
+  if(t)out.push(t);
+
+  /* frequência cardíaca */
+  const fcOf=es=>es.flatMap(fcArr);
+  t=trendLine(fcOf(cur),fcOf(prev),3,'心拍数の平均','bpm','❤️');
+  if(t)out.push(t);
+
+  /* sono */
+  const so=es=>es.filter(e=>e.sonoMin).map(e=>e.sonoMin);
+  const cs=so(cur),ps=so(prev);
+  if(cs.length>=3){
+    const m=Math.round(avg(cs));
+    if(m<360)out.push('😴直近7日間の平均睡眠時間は<b>'+minToHM(m)+'</b>で、推奨時間を下回っています。');
+    else{
+      const st=trendLine(cs,ps,3,'睡眠時間の平均','min','😴');
+      if(st)out.push(st);
+    }
+  }
+
+  /* consistência de treino */
+  const tc=cur.filter(e=>e.exe).length, tp=prev.filter(e=>e.exe).length;
+  if(cur.length>=3||prev.length>=3){
+    if(tc===0&&tp>=2)out.push('🏋️直近7日間、運動の記録がありません（前週は'+tp+'回）。');
+    else if(tp>=1&&Math.abs(tc-tp)>=2)out.push('🏋️直近7日間で<b>'+tc+'回</b>運動しました（前週は'+tp+'回）。');
+  }
+
+  /* correlação sono × pressão (últimos 30 dias) */
+  const M=30*864e5;
+  const recent=arr.filter(e=>e.ts>now-M&&e.sonoMin&&e.pa&&e.pa.length);
+  const low=recent.filter(e=>e.sonoMin<360), ok=recent.filter(e=>e.sonoMin>=360);
+  if(low.length>=3&&ok.length>=3){
+    const avgLow=avg(low.flatMap(e=>e.pa.map(m=>m.s)));
+    const avgOk=avg(ok.flatMap(e=>e.pa.map(m=>m.s)));
+    const diff=Math.round(avgLow-avgOk);
+    if(diff>=4)out.push('🔎睡眠6時間未満の日（直近30日間）は、十分な睡眠を取った日と比べて収縮期血圧の平均が<b>'+diff+'mmHg高く</b>なっています（'+Math.round(avgLow)+' 対 '+Math.round(avgOk)+'）。');
+  }
+
+  /* peso e glicose — apenas relata a tendência, sem julgar direção */
+  const pesoOf=es=>es.filter(e=>e.peso).map(e=>e.peso);
+  t=trendLine(pesoOf(cur),pesoOf(prev),3,'体重の平均','kg','⚖️');
+  if(t)out.push(t);
+  const glicOf=es=>es.filter(e=>e.glicose).map(e=>e.glicose);
+  t=trendLine(glicOf(cur),glicOf(prev),3,'血糖値の平均','mg/dL','🩸');
+  if(t)out.push(t);
+
+  document.getElementById('insights').innerHTML=out.length?out.map(t=>'<div class="insight">'+t+'</div>').join(''):'';
+}
+
+/* ---------- resumo mensal automático (Fase 4) ---------- */
+function monthSummaryText(arr){
+  const now=new Date();
+  const m0=new Date(now.getFullYear(),now.getMonth(),1).getTime();
+  const nomeMes=MESES[now.getMonth()];
+  const ps=periodStats(arr,m0,Date.now()+1);
+  if(ps.regs<3)return null;
+  const partes=[];
+  partes.push(nomeMes+'は<b>'+ps.regs+'件</b>の記録があり');
+  if(ps.sys.length)partes.push('平均血圧は<b>'+Math.round(avg(ps.sys))+'/'+Math.round(avg(ps.dia))+' mmHg</b>');
+  if(ps.fc.length)partes.push('平均心拍数は<b>'+Math.round(avg(ps.fc))+' bpm</b>');
+  if(ps.sono.length)partes.push('一晩あたりの平均睡眠時間は<b>'+minToHM(Math.round(avg(ps.sono)))+'</b>');
+  if(ps.peso.length)partes.push('平均体重は<b>'+avg(ps.peso).toFixed(1)+' kg</b>');
+  if(ps.glic.length)partes.push('平均血糖値は<b>'+Math.round(avg(ps.glic))+' mg/dL</b>');
+  partes.push('運動は<b>'+ps.treinos+'回</b>記録しました');
+  if(partes.length<=1)return null;
+  const corpo=partes.slice(1).join('、');
+  return '📅 '+partes[0]+'、'+corpo+'。';
+}
+
+
+/* ---------- histórico ---------- */
+const CHIPS={pa:['血圧','--c-pa'],fc:['心拍数','--c-fc'],sono:['睡眠','--c-sono'],peso:['体重','--c-peso'],glic:['血糖値','--c-glic'],ali:['食事','--c-ali'],exe:['運動','--c-exe'],sup:['サプリ','--c-sup'],men:['気分','--c-men']};
+function chip(k){const c=CHIPS[k];return '<span class="chip" style="background:var('+c[1]+')">'+c[0]+'</span>'}
+function entryHTML(e){
+  let b='';
+  if(e.pa&&e.pa.length)b+=chip('pa')+e.pa.map(m=>m.s+'/'+m.d).join(' · ')+' mmHg\n';
+  if(fcArr(e).length)b+=chip('fc')+fcArr(e).join(' · ')+' bpm\n';
+  if(e.sonoMin)b+=chip('sono')+minToHM(e.sonoMin)+(e.sonoQ?' ('+e.sonoQ+')':'')+'\n';
+  if(e.peso)b+=chip('peso')+e.peso+' kg\n';
+  if(e.glicose)b+=chip('glic')+e.glicose+' mg/dL\n';
+  if(e.ali)b+=chip('ali')+esc(e.ali)+'\n';
+  if(e.exe)b+=chip('exe')+esc(e.exe)+'\n';
+  if(e.sup)b+=chip('sup')+esc(e.sup)+'\n';
+  if(e.mental)b+=chip('men')+esc(e.mental)+'\n';
+  if(e.obs)b+='📝 '+esc(e.obs)+'\n';
+  return '<div class="entry"><div class="et"><span>'+fmtHora(e.ts)+'</span>'+
+    '<span><button class="btn-mini" onclick="editEntry(\''+e.id+'\')">編集</button> '+
+    '<button class="btn-mini btn-danger" onclick="delEntry(\''+e.id+'\')">削除</button></span></div>'+
+    '<div class="eb">'+b.trim()+'</div></div>';
+}
+function renderHist(){
+  const arr=load();const root=document.getElementById('histRoot');
+  if(!arr.length){root.innerHTML='<div class="card empty">まだ記録がありません。＋新規をタップして始めましょう。</div>';return}
+  const tree={};
+  arr.forEach(e=>{
+    const d=new Date(e.ts),y=d.getFullYear(),m=d.getMonth(),dia=pad(d.getDate());
+    ((tree[y]=tree[y]||{})[m]=tree[y][m]||{})[dia]=(tree[y][m][dia]||[]).concat(e);
+  });
+  let html='';
+  Object.keys(tree).sort((a,b)=>b-a).forEach((y,yi)=>{
+    let yc=0;Object.values(tree[y]).forEach(m=>Object.values(m).forEach(d=>yc+=d.length));
+    html+='<details '+(yi===0?'open':'')+'><summary>'+y+'<span class="n">'+yc+' registros</span></summary>';
+    Object.keys(tree[y]).sort((a,b)=>b-a).forEach((m,mi)=>{
+      let mc=0;Object.values(tree[y][m]).forEach(d=>mc+=d.length);
+      html+='<details class="month" '+(yi===0&&mi===0?'open':'')+'><summary>'+MESES[m]+'<span class="n">'+mc+'</span></summary>';
+      Object.keys(tree[y][m]).sort((a,b)=>b-a).forEach(dia=>{
+        const list=tree[y][m][dia].sort((a,b)=>b.ts-a.ts);
+        const dt=new Date(list[0].ts);
+        html+='<div class="day"><h4>'+fmtDia(dt)+'</h4>'+list.map(entryHTML).join('')+'</div>';
+      });
+      html+='</details>';
+    });
+    html+='</details>';
+  });
+  root.innerHTML=html;
+}
+
+/* ---------- FASE 2: análises ---------- */
+let PER=7;
+function setPer(p,btn){PER=p;document.querySelectorAll('#segPer button').forEach(b=>b.classList.remove('on'));btn.classList.add('on');renderAnal()}
+function dayKey(ts){const d=new Date(ts);return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate())}
+function collectDaily(arr,fromTs,toTs){
+  const days={};
+  arr.forEach(e=>{
+    if(e.ts<fromTs||e.ts>=toTs)return;
+    const k=dayKey(e.ts);
+    const d=days[k]=days[k]||{sys:[],dia:[],fc:[],sono:[],peso:[],glic:[],exe:0};
+    (e.pa||[]).forEach(m=>{d.sys.push(m.s);d.dia.push(m.d)});
+    fcArr(e).forEach(v=>d.fc.push(v));
+    if(e.sonoMin)d.sono.push(e.sonoMin);
+    if(e.peso)d.peso.push(e.peso);
+    if(e.glicose)d.glic.push(e.glicose);
+    if(e.exe)d.exe++;
+  });
+  return Object.keys(days).sort().map(k=>({k:k,d:days[k]}));
+}
+function chartTouchOverlay(chartId,colors){
+  let g='<g id="'+chartId+'-touch">';
+  g+='<line id="'+chartId+'-guide" x1="0" y1="12" x2="0" y2="140" stroke="var(--sub)" stroke-width="1" stroke-dasharray="3,3" opacity="0"/>';
+  colors.forEach((c,i)=>{
+    g+='<circle id="'+chartId+'-dot'+i+'" r="4.5" fill="var(--card)" stroke="'+c+'" stroke-width="2.4" opacity="0"/>';
+  });
+  g+='<text id="'+chartId+'-label" x="0" y="26" font-size="11" font-weight="800" fill="var(--ink)" stroke="var(--card)" stroke-width="3" paint-order="stroke" text-anchor="middle" opacity="0"></text>';
+  g+='</g>';
+  return g;
+}
+function lineChart(series,fmtY,chartId,labels){
+  /* series: [{color,pts:[num|null,...]}], mesmo comprimento */
+  const n=series[0].pts.length;
+  const all=series.flatMap(s=>s.pts.filter(v=>v!=null));
+  if(!all.length)return '';
+  let mn=Math.min(...all),mx=Math.max(...all);
+  if(mn===mx){mn-=5;mx+=5}else{const m=(mx-mn)*.1;mn-=m;mx+=m}
+  const L=34,R=314,T=12,B=140;
+  const X=i=>n===1?(L+R)/2:L+(i/(n-1))*(R-L);
+  const Y=v=>B-((v-mn)/(mx-mn))*(B-T);
+  let out='';
+  /* linhas de grade + rótulos y */
+  [mn,(mn+mx)/2,mx].forEach(v=>{
+    out+='<line x1="'+L+'" y1="'+Y(v)+'" x2="'+R+'" y2="'+Y(v)+'" stroke="var(--line)" stroke-width="1"/>';
+    out+='<text x="'+(L-4)+'" y="'+(Y(v)+4)+'" font-size="10" fill="var(--sub)" text-anchor="end">'+(fmtY?fmtY(v):Math.round(v))+'</text>';
+  });
+  series.forEach(s=>{
+    let seg=[];const segs=[];
+    s.pts.forEach((v,i)=>{if(v==null){if(seg.length)segs.push(seg);seg=[]}else seg.push([X(i),Y(v)])});
+    if(seg.length)segs.push(seg);
+    segs.forEach(sg=>{
+      if(sg.length>1)out+='<polyline fill="none" stroke="'+s.color+'" stroke-width="2.2" stroke-linejoin="round" points="'+sg.map(p=>p[0].toFixed(1)+','+p[1].toFixed(1)).join(' ')+'"/>';
+      sg.forEach(p=>{out+='<circle cx="'+p[0].toFixed(1)+'" cy="'+p[1].toFixed(1)+'" r="2.6" fill="'+s.color+'"/>'});
+    });
+  });
+  if(chartId){
+    window.__charts=window.__charts||{};
+    window.__charts[chartId]={n,X,Y,series,labels:labels||[],fmtY,L,R};
+    out+=chartTouchOverlay(chartId,series.map(s=>s.color));
+  }
+  return out;
+}
+function barChart(pts,color,fmtY,chartId,labels){
+  const vals=pts.filter(v=>v!=null);
+  if(!vals.length)return '';
+  const mx=Math.max(...vals)*1.15;
+  const L=34,R=314,T=12,B=140,n=pts.length;
+  const bw=Math.min(18,(R-L)/n*.65);
+  const X=i=>n===1?(L+R)/2:L+(i/(n-1))*(R-L);
+  const Y=v=>B-(v/mx)*(B-T);
+  let out='';
+  [0,mx/2,mx].forEach(v=>{
+    const y=Y(v);
+    out+='<line x1="'+L+'" y1="'+y+'" x2="'+R+'" y2="'+y+'" stroke="var(--line)"/>';
+    out+='<text x="'+(L-4)+'" y="'+(y+4)+'" font-size="10" fill="var(--sub)" text-anchor="end">'+(fmtY?fmtY(v):Math.round(v))+'</text>';
+  });
+  pts.forEach((v,i)=>{
+    if(v==null)return;
+    const cx=X(i);
+    const h=(v/mx)*(B-T);
+    out+='<rect x="'+(cx-bw/2)+'" y="'+(B-h)+'" width="'+bw+'" height="'+h+'" rx="3" fill="'+color+'"/>';
+  });
+  if(chartId){
+    window.__charts=window.__charts||{};
+    window.__charts[chartId]={n,X,Y,series:[{color,pts}],labels:labels||[],fmtY,L,R};
+    out+=chartTouchOverlay(chartId,[color]);
+  }
+  return out;
+}
+function wireChart(id){
+  const svg=document.getElementById(id);
+  const data=window.__charts&&window.__charts[id];
+  if(!svg||!data)return;
+  const guide=document.getElementById(id+'-guide');
+  const label=document.getElementById(id+'-label');
+  const dots=data.series.map((s,si)=>document.getElementById(id+'-dot'+si));
+  function update(clientX){
+    const rect=svg.getBoundingClientRect();
+    if(!rect.width)return;
+    const vbX=(clientX-rect.left)*(320/rect.width);
+    let idx=data.n===1?0:Math.round((vbX-data.L)/(data.R-data.L)*(data.n-1));
+    idx=Math.max(0,Math.min(data.n-1,idx));
+    const X=data.X(idx);
+    if(guide){guide.setAttribute('x1',X);guide.setAttribute('x2',X);guide.setAttribute('opacity',1);}
+    const parts=[];
+    data.series.forEach((s,si)=>{
+      const v=s.pts[idx];
+      const dot=dots[si];
+      if(v==null){if(dot)dot.setAttribute('opacity',0);return;}
+      const Y=data.Y(v);
+      if(dot){dot.setAttribute('cx',X);dot.setAttribute('cy',Y);dot.setAttribute('opacity',1);}
+      parts.push(data.fmtY?data.fmtY(v):Math.round(v));
+    });
+    const dateLab=data.labels[idx]?data.labels[idx]+': ':'';
+    if(label){
+      label.textContent=dateLab+parts.join(' / ');
+      let lx=X;if(lx<70)lx=70;if(lx>250)lx=250;
+      label.setAttribute('x',lx);
+      label.setAttribute('opacity',parts.length?1:0);
+    }
+  }
+  function hide(){
+    if(guide)guide.setAttribute('opacity',0);
+    dots.forEach(d=>d&&d.setAttribute('opacity',0));
+    if(label)label.setAttribute('opacity',0);
+  }
+  svg.addEventListener('pointerdown',e=>{update(e.clientX)});
+  svg.addEventListener('pointermove',e=>{if(e.buttons)update(e.clientX)});
+  svg.addEventListener('pointerup',hide);
+  svg.addEventListener('pointercancel',hide);
+  svg.addEventListener('pointerleave',hide);
+  svg.addEventListener('touchmove',e=>{if(e.touches[0]){update(e.touches[0].clientX);e.preventDefault()}},{passive:false});
+  svg.addEventListener('touchend',hide);
+}
+function chartCard(title,inner,legend,xl,xr,chartId){
+  if(!inner)return '';
+  return '<div class="card"><h2>'+title+'</h2>'+
+    '<svg class="chart"'+(chartId?' id="'+chartId+'"':'')+' viewBox="0 0 320 158" preserveAspectRatio="none">'+inner+
+    '<text x="34" y="154" font-size="10" fill="var(--sub)">'+xl+'</text>'+
+    '<text x="314" y="154" font-size="10" fill="var(--sub)" text-anchor="end">'+xr+'</text></svg>'+
+    (legend||'')+(chartId?'<div class="chart-hint">👆タップ＆ドラッグで数値を表示</div>':'')+'</div>';
+}
+function periodStats(arr,fromTs,toTs){
+  const s={sys:[],dia:[],fc:[],sono:[],peso:[],glic:[],treinos:0,regs:0};
+  arr.forEach(e=>{
+    if(e.ts<fromTs||e.ts>=toTs)return;
+    s.regs++;
+    (e.pa||[]).forEach(m=>{s.sys.push(m.s);s.dia.push(m.d)});
+    fcArr(e).forEach(v=>s.fc.push(v));
+    if(e.sonoMin)s.sono.push(e.sonoMin);
+    if(e.peso)s.peso.push(e.peso);
+    if(e.glicose)s.glic.push(e.glicose);
+    if(e.exe)s.treinos++;
+  });
+  return s;
+}
+function compCell(cur,prev,fmt,invert){
+  const f=fmt||(v=>Math.round(v));
+  if(cur==null&&prev==null)return '<td class="same">—</td><td class="same">—</td><td class="same">—</td>';
+  const c=cur==null?'—':f(cur),p=prev==null?'—':f(prev);
+  let d='—',cls='same';
+  if(cur!=null&&prev!=null){
+    const diff=cur-prev;
+    if(Math.abs(diff)<0.5){d='=';}
+    else{
+      d=(diff>0?'▲ ':'▼ ')+f(Math.abs(diff));
+      /* para pressão/FC/glicose, subir = atenção (vermelho); para sono/treinos, subir = bom (verde); peso fica neutro */
+      cls = invert==='neutral' ? 'same' : (diff>0?(invert?'down':'up'):(invert?'up':'down'));
+    }
+  }
+  return '<td>'+c+'</td><td>'+p+'</td><td class="'+cls+'">'+d+'</td>';
+}
+function compTable(title,cur,prev,labCur,labPrev){
+  const mAvg=a=>a.length?avg(a):null;
+  const rows=[
+    ['平均収縮期血圧',mAvg(cur.sys),mAvg(prev.sys),null,false],
+    ['平均拡張期血圧',mAvg(cur.dia),mAvg(prev.dia),null,false],
+    ['平均心拍数',mAvg(cur.fc),mAvg(prev.fc),null,false],
+    ['平均睡眠',mAvg(cur.sono),mAvg(prev.sono),v=>minToHM(Math.round(v)),true],
+    ['平均体重',mAvg(cur.peso),mAvg(prev.peso),v=>v.toFixed(1)+' kg','neutral'],
+    ['平均血糖値',mAvg(cur.glic),mAvg(prev.glic),v=>Math.round(v)+' mg/dL',false],
+    ['運動回数',cur.treinos,prev.treinos,null,true],
+    ['記録数',cur.regs,prev.regs,null,true]
+  ];
+  return '<div class="card"><h2>'+title+'</h2><table class="comp">'+
+    '<tr><th></th><th>'+labCur+'</th><th>'+labPrev+'</th><th>Δ</th></tr>'+
+    rows.map(r=>'<tr><td>'+r[0]+'</td>'+compCell(r[1],r[2],r[3],r[4])+'</tr>').join('')+
+    '</table></div>';
+}
+function renderAnal(){
+  const arr=load();const box=document.getElementById('analBody');
+  if(!arr.length){box.innerHTML='<div class="card empty">Sem dados ainda. Registre alguns dias e volte aqui.</div>';window.__analWireLater=[];return}
+  let html='';
+  const resumo=monthSummaryText(arr);
+  if(resumo)html+='<div class="insight">'+resumo+'</div>';
+  const now=new Date();now.setHours(23,59,59,999);
+  const toTs=now.getTime()+1;
+  const fromTs=toTs-PER*864e5;
+  const daily=collectDaily(arr,fromTs,toTs);
+  if(!daily.length){
+    html+='<div class="card empty">直近'+PER+'日間に記録がありません。</div>';
+    window.__analWireLater=[];
+  }else{
+    const xl=daily[0].k.slice(8)+'/'+daily[0].k.slice(5,7);
+    const xr=daily[daily.length-1].k.slice(8)+'/'+daily[daily.length-1].k.slice(5,7);
+    const mAvg=a=>a.length?avg(a):null;
+    /* médias do período */
+    const ps=periodStats(arr,fromTs,toTs);
+    const card=(lab,val,color)=>'<div class="stat"><div class="lab"><span class="dot" style="background:'+color+'"></span>'+lab+'</div><div class="val" style="font-size:20px">'+val+'</div></div>';
+    html+='<div class="avg-grid">'+
+      card('平均血圧',ps.sys.length?Math.round(avg(ps.sys))+'/'+Math.round(avg(ps.dia))+' <small>mmHg</small>':'—','var(--c-pa)')+
+      card('平均心拍数',ps.fc.length?Math.round(avg(ps.fc))+' <small>bpm</small>':'—','var(--c-fc)')+
+      card('平均睡眠',ps.sono.length?minToHM(Math.round(avg(ps.sono))):'—','var(--c-sono)')+
+      card('運動回数',ps.treinos+' <small>期間内</small>','var(--c-exe)')+
+      (ps.peso.length?card('平均体重',avg(ps.peso).toFixed(1)+' <small>kg</small>','var(--c-peso)'):'')+
+      (ps.glic.length?card('平均血糖値',Math.round(avg(ps.glic))+' <small>mg/dL</small>','var(--c-glic)'):'')+
+      '</div>';
+    /* gráficos: médias diárias */
+    const sysP=daily.map(x=>mAvg(x.d.sys)),diaP=daily.map(x=>mAvg(x.d.dia));
+    const fcP=daily.map(x=>mAvg(x.d.fc));
+    const soP=daily.map(x=>mAvg(x.d.sono));
+    const pesoP=daily.map(x=>mAvg(x.d.peso));
+    const glicP=daily.map(x=>mAvg(x.d.glic));
+    const dayLabels=daily.map(x=>x.k.slice(8)+'/'+x.k.slice(5,7));
+    const cPA=getComputedStyle(document.documentElement).getPropertyValue('--c-pa').trim();
+    const cSO=getComputedStyle(document.documentElement).getPropertyValue('--c-sono').trim();
+    const cFC=getComputedStyle(document.documentElement).getPropertyValue('--c-fc').trim();
+    const cPeso=getComputedStyle(document.documentElement).getPropertyValue('--c-peso').trim();
+    const cGlic=getComputedStyle(document.documentElement).getPropertyValue('--c-glic').trim();
+    const wireLater=[];
+    if(sysP.some(v=>v!=null)){
+      html+=chartCard('血圧（日別平均）',lineChart([{color:cPA,pts:sysP},{color:cSO,pts:diaP}],null,'chPA',dayLabels),
+        '<div class="legend"><span><i style="background:var(--c-pa)"></i>収縮期</span><span><i style="background:var(--c-sono)"></i>拡張期</span></div>',xl,xr,'chPA');
+      wireLater.push('chPA');
+    }
+    if(fcP.some(v=>v!=null)){
+      html+=chartCard('心拍数（日別平均）',lineChart([{color:cFC,pts:fcP}],null,'chFC',dayLabels),'',xl,xr,'chFC');
+      wireLater.push('chFC');
+    }
+    if(soP.some(v=>v!=null)){
+      html+=chartCard('1日の睡眠時間',barChart(soP,cSO,v=>Math.round(v/60)+'h','chSono',dayLabels),'',xl,xr,'chSono');
+      wireLater.push('chSono');
+    }
+    if(pesoP.some(v=>v!=null)){
+      html+=chartCard('体重（日別平均）',lineChart([{color:cPeso,pts:pesoP}],v=>v.toFixed(1),'chPeso',dayLabels),'',xl,xr,'chPeso');
+      wireLater.push('chPeso');
+    }
+    if(glicP.some(v=>v!=null)){
+      html+=chartCard('血糖値（日別平均）',lineChart([{color:cGlic,pts:glicP}],null,'chGlic',dayLabels),'',xl,xr,'chGlic');
+      wireLater.push('chGlic');
+    }
+    window.__analWireLater=wireLater;
+  }
+  /* comparações */
+  const W=7*864e5;
+  html+=compTable('今週 × 先週',
+    periodStats(arr,toTs-W,toTs),periodStats(arr,toTs-2*W,toTs-W),'直近7日','前7日');
+  const m0=new Date();m0.setDate(1);m0.setHours(0,0,0,0);
+  const mPrev=new Date(m0);mPrev.setMonth(mPrev.getMonth()-1);
+  html+=compTable('今月 × 先月（'+MESES[new Date().getMonth()]+' × '+MESES[mPrev.getMonth()]+'）',
+    periodStats(arr,m0.getTime(),toTs),periodStats(arr,mPrev.getTime(),m0.getTime()),'今月','先月');
+  box.innerHTML=html;
+  (window.__analWireLater||[]).forEach(wireChart);
+}
+
+/* ---------- 医師向けレポート (印刷 / PDF) ---------- */
+function openReport(){
+ try{
+  const arr=load();
+  if(!arr.length){alert('レポートを作成できる記録がまだありません。');return}
+  const now=new Date();
+  const toTs=now.getTime()+1;
+  const fromTs=toTs-PER*864e5;
+  const inPeriod=arr.filter(e=>e.ts>=fromTs&&e.ts<toTs).sort((a,b)=>a.ts-b.ts);
+  if(!inPeriod.length){alert('選択した期間（'+PER+'日間）に記録がありません。「分析」で期間を変更してから作成してください。');return}
+  const ps=periodStats(arr,fromTs,toTs);
+  const fmtDC=ts=>{const d=new Date(ts);return pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear()};
+  const avgBox=(pt,jp,val)=>'<div class="rp-avg-box"><div class="l">'+pt+'<small>'+jp+'</small></div><div class="v">'+val+'</div></div>';
+
+  let html='';
+  html+='<div class="rp-h1">健康レポート <small>健康365</small></div>';
+  html+='<div class="rp-meta">期間: '+fmtDC(fromTs)+' – '+fmtDC(toTs-1)+' ('+PER+'日間)<br>作成日: '+fmtDC(Date.now())+'</div>';
+
+  html+='<div class="rp-section-title">期間の平均</div>';
+  html+='<div class="rp-avg-grid">';
+  html+=avgBox('血圧','', ps.sys.length?Math.round(avg(ps.sys))+'/'+Math.round(avg(ps.dia))+' mmHg':'—');
+  html+=avgBox('心拍数','', ps.fc.length?Math.round(avg(ps.fc))+' bpm':'—');
+  html+=avgBox('睡眠','', ps.sono.length?minToHM(Math.round(avg(ps.sono))):'—');
+  html+=avgBox('体重','', ps.peso.length?avg(ps.peso).toFixed(1)+' kg':'—');
+  html+=avgBox('血糖値','', ps.glic.length?Math.round(avg(ps.glic))+' mg/dL':'—');
+  html+=avgBox('運動回数','', ps.treinos+'');
+  html+='</div>';
+
+  const daily=collectDaily(arr,fromTs,toTs);
+  if(daily.length){
+    const mAvgL=a=>a.length?avg(a):null;
+    const sysP=daily.map(x=>mAvgL(x.d.sys)),diaP=daily.map(x=>mAvgL(x.d.dia));
+    if(sysP.some(v=>v!=null)){
+      const xl=daily[0].k.slice(8)+'/'+daily[0].k.slice(5,7);
+      const xr=daily[daily.length-1].k.slice(8)+'/'+daily[daily.length-1].k.slice(5,7);
+      html+='<div class="rp-section-title">血圧の推移</div>';
+      html+='<svg viewBox="0 0 320 158" style="width:100%;height:150px" preserveAspectRatio="none">'+
+        lineChart([{color:'#C24941',pts:sysP},{color:'#5560A4',pts:diaP}])+
+        '<text x="34" y="154" font-size="10" fill="#666">'+xl+'</text>'+
+        '<text x="314" y="154" font-size="10" fill="#666" text-anchor="end">'+xr+'</text></svg>';
+      html+='<div style="font-size:11px;color:#666">■収縮期　■拡張期</div>';
+    }
+  }
+
+  html+='<div class="rp-section-title">詳細記録</div>';
+  html+='<table class="rp-table"><thead><tr>'+
+    '<th>日付</th>'+
+    '<th>血圧</th>'+
+    '<th>心拍数</th>'+
+    '<th>睡眠</th>'+
+    '<th>体重</th>'+
+    '<th>血糖値</th>'+
+    '<th>運動</th>'+
+    '</tr></thead><tbody>';
+  inPeriod.forEach(e=>{
+    const d=new Date(e.ts);
+    const dataTxt=pad(d.getDate())+'/'+pad(d.getMonth()+1)+' '+pad(d.getHours())+':'+pad(d.getMinutes());
+    const paTxt=(e.pa&&e.pa.length)?e.pa.map(m=>m.s+'/'+m.d).join(', '):'—';
+    const fcTxt=fcArr(e).length?fcArr(e).join(', '):'—';
+    const sonoTxt=e.sonoMin?minToHM(e.sonoMin):'—';
+    const pesoTxt=e.peso?e.peso+' kg':'—';
+    const glicTxt=e.glicose?e.glicose+' mg/dL':'—';
+    const exeTxt=e.exe?esc(e.exe.length>24?e.exe.slice(0,24)+'…':e.exe):'—';
+    html+='<tr><td>'+dataTxt+'</td><td>'+paTxt+'</td><td>'+fcTxt+'</td><td>'+sonoTxt+'</td><td>'+pesoTxt+'</td><td>'+glicTxt+'</td><td>'+exeTxt+'</td></tr>';
+  });
+  html+='</tbody></table>';
+
+  html+='<div style="font-size:10px;color:#888;margin-top:14px">本レポートは患者自身の記録に基づき自動生成されたものであり、医学的な検証は行われていません。</div>';
+
+  document.getElementById('printReport').innerHTML=html;
+  go('relatorio');
+ }catch(err){
+  alert('レポートを作成できませんでした。エラー: '+(err&&err.message?err.message:err));
+ }
+}
+function doSearch(){
+  const q=document.getElementById('q').value.trim().toLowerCase();
+  const box=document.getElementById('results');
+  if(!q){box.innerHTML='<div class="empty">Digite uma palavra para pesquisar.</div>';return}
+  const arr=load();
+  const hits=arr.filter(e=>{
+    const numTxt=[
+      ...(e.pa||[]).flatMap(m=>[String(m.s),String(m.d),m.s+'/'+m.d]),
+      ...fcArr(e).map(String),
+      e.peso!=null?String(e.peso):null,
+      e.glicose!=null?String(e.glicose):null,
+      e.sonoMin!=null?minToHM(e.sonoMin):null
+    ].filter(Boolean).join(' ');
+    const txt=[e.ali,e.exe,e.sup,e.mental,e.obs,e.sonoQ,numTxt].filter(Boolean).join(' ').toLowerCase();
+    return txt.includes(q);
+  }).sort((a,b)=>b.ts-a.ts);
+  if(!hits.length){box.innerHTML='<div class="card empty">Nada encontrado para “'+esc(q)+'”.</div>';return}
+  const rx=new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','gi');
+  box.innerHTML='<div class="card"><h2>'+hits.length+' resultado'+(hits.length>1?'s':'')+'</h2>'+
+    hits.map(e=>{
+      const d=new Date(e.ts);
+      let h=entryHTML(e).replace(rx,'<mark class="result-hl">$1</mark>');
+      return '<div style="margin-bottom:4px;font-size:12px;color:var(--teal);font-weight:700">'+
+        pad(d.getDate())+'/'+pad(d.getMonth()+1)+'/'+d.getFullYear()+'</div>'+h;
+    }).join('')+'</div>';
+}
+
+/* ---------- backup / restauração ---------- */
+async function exportData(){
+  const arr=load();
+  if(!arr.length){alert('保存できる記録がまだありません。');return}
+  const d=new Date();
+  const nome='saude365-backup-'+d.getFullYear()+pad(d.getMonth()+1)+pad(d.getDate())+'.json';
+  const json=JSON.stringify(arr,null,1);
+  /* 1) Menu de compartilhar do celular (funciona no iPhone/Android) */
+  try{
+    const file=new File([json],nome,{type:'application/json'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){
+      await navigator.share({files:[file],title:'健康365バックアップ'});
+      return;
+    }
+  }catch(err){if(err&&err.name==='AbortError')return;/* usuário cancelou */}
+  /* 2) Download direto (funciona em computador) */
+  try{
+    const blob=new Blob([json],{type:'application/json'});
+    const a=document.createElement('a');
+    a.href=URL.createObjectURL(blob);a.download=nome;
+    document.body.appendChild(a);a.click();a.remove();
+    setTimeout(()=>URL.revokeObjectURL(a.href),2000);
+    return;
+  }catch(err){}
+  /* 3) Último recurso: mostrar o texto para copiar */
+  showCopyBox(json);
+}
+function showCopyBox(json){
+  let ov=document.getElementById('copyOv');
+  if(!ov){
+    ov=document.createElement('div');ov.id='copyOv';
+    ov.style.cssText='position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px';
+    ov.innerHTML='<div style="background:#fff;border-radius:14px;padding:16px;max-width:480px;width:100%">'+
+      '<b style="display:block;margin-bottom:8px">以下のバックアップをコピーしてください</b>'+
+      '<div style="font-size:13px;color:#5D6F6B;margin-bottom:8px">すべて選択してコピーし、メモやメールに貼り付けて保存してください。</div>'+
+      '<textarea id="copyTa" style="width:100%;height:180px;font-size:12px;font-family:monospace"></textarea>'+
+      '<div style="display:flex;gap:8px;margin-top:10px">'+
+      '<button class="btn-ghost" style="flex:1" onclick="copyTaSel()">コピー</button>'+
+      '<button class="btn-ghost" style="flex:1" onclick="document.getElementById(\'copyOv\').remove()">閉じる</button>'+
+      '</div></div>';
+    document.body.appendChild(ov);
+  }
+  document.getElementById('copyTa').value=json;
+}
+function copyTaSel(){
+  const ta=document.getElementById('copyTa');
+  ta.focus();ta.select();ta.setSelectionRange(0,ta.value.length);
+  try{
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value)}
+    else{document.execCommand('copy')}
+    alert('コピーしました！メモやメールに貼り付けて保存してください。');
+  }catch(e){alert('テキストを選択して手動でコピーしてください。')}
+}
+function importData(inp){
+  const f=inp.files[0];if(!f)return;
+  const r=new FileReader();
+  r.onload=()=>{
+    try{
+      const data=JSON.parse(r.result);
+      if(!Array.isArray(data))throw 0;
+      const cur=load();const ids=new Set(cur.map(e=>e.id));
+      let add=0;data.forEach(e=>{if(e&&e.id&&!ids.has(e.id)){cur.push(e);add++}});
+      cur.sort((a,b)=>a.ts-b.ts);persist(cur);
+      alert(add+'件の記録を復元しました。');renderHome();
+    }catch(e){alert('無効なファイルです。このアプリで作成したバックアップを使用してください。')}
+  };
+  r.readAsText(f);inp.value='';
+}
+
+/* ---------- tema claro/escuro ---------- */
+function applyTheme(t){
+  document.documentElement.setAttribute('data-theme', t==='dark'?'dark':'light');
+  try{localStorage.setItem('saude365_theme', t)}catch(e){}
+  const btn=document.getElementById('themeToggleBtn');
+  if(btn)btn.textContent = t==='dark' ? '☀️ ライトモード' : '🌙 ダークモード';
+  const mc=document.querySelector('meta[name="theme-color"]');
+  if(mc)mc.setAttribute('content', t==='dark' ? '#0F1614' : '#0E7C6B');
+}
+function toggleTheme(){
+  const cur=document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light';
+  applyTheme(cur==='dark'?'light':'dark');
+  renderHome();
+  if(document.getElementById('scr-anal').classList.contains('active'))renderAnal();
+}
+
+/* ---------- init ---------- */
+document.getElementById('todayLabel').textContent=fmtDia(new Date());
+applyTheme(document.documentElement.getAttribute('data-theme')==='dark'?'dark':'light');
+renderHome();
+</script>
+</body>
+</html>
